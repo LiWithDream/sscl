@@ -1,0 +1,4574 @@
+{
+  "name": "open_visual_lexicon_syn380",
+  "version": "1.0.0",
+  "description": "Zero-label 380-concept (240 Thing + 140 Stuff) open visual lexicon augmented with WordNet synonyms and concise visual definitions for open-lexicon SGSR grounding and synonym-safe negative mining.",
+  "num_concepts": 380,
+  "num_thing": 240,
+  "num_stuff": 140,
+  "admission_rule": {
+    "min_self_cosine": 0.85,
+    "min_cross_concept_margin": 0.05,
+    "max_variants_per_concept": 8,
+    "verified_models": [
+      "EVA02-CLIP-B-16",
+      "EVA02-CLIP-L-14-336"
+    ],
+    "mean_variants_per_concept": 2.953,
+    "concepts_with_multi_variants": 337,
+    "definitions_admitted": 128,
+    "min_admitted_cosine_vitb": 0.8501,
+    "min_admitted_margin_vitb": 0.05,
+    "min_admitted_cosine_vitl": 0.8507,
+    "min_admitted_margin_vitl": 0.0502
+  },
+  "prompt_templates": [
+    "a photo of {}",
+    "a photo of {} in the scene",
+    "a close-up photo of {}"
+  ],
+  "teacher_definition_template": "a photo of {name}, {visual_definition}",
+  "concepts": [
+    {
+      "name": "person",
+      "kind": "thing",
+      "group": "people",
+      "synonyms": [
+        "person",
+        "human",
+        "adult person",
+        "standing person"
+      ],
+      "visual_definition": "a human person with head, torso, arms, and legs",
+      "definition_admitted": false
+    },
+    {
+      "name": "child",
+      "kind": "thing",
+      "group": "people",
+      "synonyms": [
+        "child",
+        "kid",
+        "young child",
+        "schoolchild"
+      ],
+      "visual_definition": "a young child or kid smaller than an adult",
+      "definition_admitted": true
+    },
+    {
+      "name": "baby",
+      "kind": "thing",
+      "group": "people",
+      "synonyms": [
+        "baby",
+        "newborn",
+        "little baby"
+      ],
+      "visual_definition": "a tiny baby or infant",
+      "definition_admitted": true
+    },
+    {
+      "name": "rider",
+      "kind": "thing",
+      "group": "people",
+      "synonyms": [
+        "rider"
+      ],
+      "visual_definition": "a rider mounted on a vehicle, bike, or animal",
+      "definition_admitted": false
+    },
+    {
+      "name": "crowd",
+      "kind": "thing",
+      "group": "people",
+      "synonyms": [
+        "crowd",
+        "gathering of people",
+        "spectators",
+        "pedestrian crowd"
+      ],
+      "visual_definition": "a dense crowd of many people gathered together",
+      "definition_admitted": true
+    },
+    {
+      "name": "dog",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "dog",
+        "puppy",
+        "pet dog",
+        "domestic dog"
+      ],
+      "visual_definition": "a furry four-legged canine dog with snout and tail",
+      "definition_admitted": false
+    },
+    {
+      "name": "cat",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "cat",
+        "feline",
+        "kitty",
+        "kitten",
+        "house cat",
+        "tabby cat"
+      ],
+      "visual_definition": "a small furry feline cat with pointed ears and whiskers",
+      "definition_admitted": false
+    },
+    {
+      "name": "horse",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "horse",
+        "stallion",
+        "pony",
+        "equine horse",
+        "galloping horse"
+      ],
+      "visual_definition": "a large four-legged equine horse with mane and hooves",
+      "definition_admitted": false
+    },
+    {
+      "name": "cow",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "cow",
+        "bovine",
+        "dairy cow"
+      ],
+      "visual_definition": "a large farm cow or cattle grazing",
+      "definition_admitted": false
+    },
+    {
+      "name": "sheep",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "sheep",
+        "ewe",
+        "woolly sheep",
+        "flock sheep"
+      ],
+      "visual_definition": "a woolly white farm sheep or lamb",
+      "definition_admitted": true
+    },
+    {
+      "name": "goat",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "goat",
+        "horned goat",
+        "mountain goat",
+        "caprine goat"
+      ],
+      "visual_definition": "a horned agile farm or mountain goat with beard",
+      "definition_admitted": false
+    },
+    {
+      "name": "pig",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "pig",
+        "hog",
+        "swine",
+        "piglet",
+        "pink pig",
+        "farm pig"
+      ],
+      "visual_definition": "a stout pink farm pig or hog with flat snout",
+      "definition_admitted": false
+    },
+    {
+      "name": "deer",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "deer",
+        "antlered deer"
+      ],
+      "visual_definition": "a slender wild deer or stag with antlers or spots",
+      "definition_admitted": true
+    },
+    {
+      "name": "bear",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "bear",
+        "black bear"
+      ],
+      "visual_definition": "a heavy thick-furred wild bear",
+      "definition_admitted": false
+    },
+    {
+      "name": "elephant",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "elephant",
+        "gray elephant",
+        "african elephant"
+      ],
+      "visual_definition": "a massive gray elephant with long trunk and large ears",
+      "definition_admitted": false
+    },
+    {
+      "name": "giraffe",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "giraffe",
+        "spotted giraffe",
+        "long-necked giraffe",
+        "tall giraffe"
+      ],
+      "visual_definition": "a tall spotted giraffe with a very long neck",
+      "definition_admitted": false
+    },
+    {
+      "name": "zebra",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "zebra",
+        "striped zebra",
+        "black-and-white zebra",
+        "wild zebra"
+      ],
+      "visual_definition": "a black-and-white striped wild zebra",
+      "definition_admitted": true
+    },
+    {
+      "name": "monkey",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "monkey",
+        "primate",
+        "chimp",
+        "simian monkey",
+        "small monkey"
+      ],
+      "visual_definition": "a climbing primate monkey with long limbs and tail",
+      "definition_admitted": false
+    },
+    {
+      "name": "lion",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "lion",
+        "lioness",
+        "maned lion",
+        "african lion",
+        "big cat lion"
+      ],
+      "visual_definition": "a tawny wild lion or lioness",
+      "definition_admitted": true
+    },
+    {
+      "name": "tiger",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "tiger",
+        "bengal tiger"
+      ],
+      "visual_definition": "a large orange wild tiger with black stripes",
+      "definition_admitted": false
+    },
+    {
+      "name": "wolf",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "wolf",
+        "gray wolf",
+        "timber wolf",
+        "wild wolf",
+        "howling wolf"
+      ],
+      "visual_definition": "a wild gray wolf with thick fur and pointed ears",
+      "definition_admitted": false
+    },
+    {
+      "name": "fox",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "fox",
+        "red fox",
+        "wild fox"
+      ],
+      "visual_definition": "a slender red fox with pointed snout and bushy tail",
+      "definition_admitted": false
+    },
+    {
+      "name": "rabbit",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "rabbit",
+        "bunny",
+        "hare",
+        "cottontail rabbit"
+      ],
+      "visual_definition": "a small furry rabbit or bunny with long ears",
+      "definition_admitted": false
+    },
+    {
+      "name": "squirrel",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "squirrel",
+        "tree squirrel",
+        "bushy-tailed squirrel",
+        "gray squirrel"
+      ],
+      "visual_definition": "a small climbing squirrel with a fluffy tail",
+      "definition_admitted": false
+    },
+    {
+      "name": "mouse",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "mouse",
+        "field mouse",
+        "tiny mouse",
+        "house mouse"
+      ],
+      "visual_definition": "a tiny furry mouse with small ears and thin tail",
+      "definition_admitted": false
+    },
+    {
+      "name": "camel",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "camel",
+        "humped camel"
+      ],
+      "visual_definition": "a tall desert camel with humped back",
+      "definition_admitted": false
+    },
+    {
+      "name": "panda",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "panda",
+        "giant panda"
+      ],
+      "visual_definition": "a black-and-white giant panda bear",
+      "definition_admitted": false
+    },
+    {
+      "name": "kangaroo",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "kangaroo",
+        "marsupial kangaroo",
+        "hopping kangaroo"
+      ],
+      "visual_definition": "an upright hopping kangaroo with strong hind legs and tail",
+      "definition_admitted": false
+    },
+    {
+      "name": "bird",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "bird",
+        "perching bird",
+        "small bird",
+        "feathered bird",
+        "avian bird"
+      ],
+      "visual_definition": "a feathered winged bird",
+      "definition_admitted": true
+    },
+    {
+      "name": "duck",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "duck",
+        "waterfowl duck",
+        "duckling",
+        "swimming duck"
+      ],
+      "visual_definition": "a web-footed swimming duck with flat bill",
+      "definition_admitted": false
+    },
+    {
+      "name": "goose",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "goose",
+        "wild goose"
+      ],
+      "visual_definition": "a long-necked waterfowl goose",
+      "definition_admitted": false
+    },
+    {
+      "name": "swan",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "swan",
+        "white swan",
+        "graceful swan",
+        "cygnus swan"
+      ],
+      "visual_definition": "a large graceful white swan with curved neck",
+      "definition_admitted": false
+    },
+    {
+      "name": "chicken",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "chicken",
+        "poultry chicken"
+      ],
+      "visual_definition": "a feathered farm chicken, hen, or rooster with comb",
+      "definition_admitted": false
+    },
+    {
+      "name": "eagle",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "eagle",
+        "bald eagle",
+        "golden eagle",
+        "raptor eagle"
+      ],
+      "visual_definition": "a large bird of prey eagle with hooked beak and broad wings",
+      "definition_admitted": false
+    },
+    {
+      "name": "owl",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "owl",
+        "horned owl",
+        "nocturnal owl",
+        "perched owl"
+      ],
+      "visual_definition": "a round-faced nocturnal owl with large forward eyes",
+      "definition_admitted": false
+    },
+    {
+      "name": "parrot",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "parrot",
+        "macaw",
+        "parakeet",
+        "colorful parrot"
+      ],
+      "visual_definition": "a brightly colored tropical parrot with curved beak",
+      "definition_admitted": false
+    },
+    {
+      "name": "pigeon",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "pigeon",
+        "rock pigeon",
+        "city pigeon",
+        "gray pigeon",
+        "street pigeon"
+      ],
+      "visual_definition": "a plump gray urban pigeon",
+      "definition_admitted": false
+    },
+    {
+      "name": "seagull",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "seagull",
+        "gull",
+        "coastal gull",
+        "white seagull"
+      ],
+      "visual_definition": "a white-and-gray coastal seagull",
+      "definition_admitted": false
+    },
+    {
+      "name": "penguin",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "penguin",
+        "flightless penguin",
+        "antarctic penguin",
+        "tuxedo penguin"
+      ],
+      "visual_definition": "an upright black-and-white flightless penguin",
+      "definition_admitted": false
+    },
+    {
+      "name": "fish",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "fish",
+        "swimming fish",
+        "aquatic fish",
+        "tropical fish",
+        "finfish"
+      ],
+      "visual_definition": "a finned aquatic fish under water",
+      "definition_admitted": false
+    },
+    {
+      "name": "shark",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "shark",
+        "great white shark",
+        "ocean shark",
+        "finned shark"
+      ],
+      "visual_definition": "a streamlined predatory ocean shark with dorsal fin",
+      "definition_admitted": false
+    },
+    {
+      "name": "whale",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "whale",
+        "humpback whale",
+        "marine whale"
+      ],
+      "visual_definition": "a giant marine whale surfacing in ocean water",
+      "definition_admitted": false
+    },
+    {
+      "name": "dolphin",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "dolphin",
+        "bottlenose dolphin"
+      ],
+      "visual_definition": "a sleek gray marine dolphin with curved dorsal fin",
+      "definition_admitted": false
+    },
+    {
+      "name": "turtle",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "turtle",
+        "tortoise",
+        "sea turtle",
+        "shelled turtle"
+      ],
+      "visual_definition": "a reptile turtle with a hard rounded shell",
+      "definition_admitted": true
+    },
+    {
+      "name": "frog",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "frog",
+        "tree frog",
+        "amphibian frog",
+        "green frog"
+      ],
+      "visual_definition": "a small moist amphibian frog with crouching hind legs",
+      "definition_admitted": false
+    },
+    {
+      "name": "snake",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "snake",
+        "serpent",
+        "coiled snake"
+      ],
+      "visual_definition": "a long legless scaly reptile snake",
+      "definition_admitted": false
+    },
+    {
+      "name": "lizard",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "lizard",
+        "reptile lizard"
+      ],
+      "visual_definition": "a scaly four-legged lizard with long tail",
+      "definition_admitted": false
+    },
+    {
+      "name": "butterfly",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "butterfly",
+        "monarch butterfly",
+        "winged butterfly",
+        "colorful butterfly"
+      ],
+      "visual_definition": "an insect butterfly with broad patterned wings",
+      "definition_admitted": false
+    },
+    {
+      "name": "bee",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "bee",
+        "honeybee",
+        "striped bee"
+      ],
+      "visual_definition": "a small yellow-and-black striped winged bee",
+      "definition_admitted": false
+    },
+    {
+      "name": "spider",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "spider",
+        "arachnid",
+        "eight-legged spider",
+        "web spider"
+      ],
+      "visual_definition": "an eight-legged arachnid spider",
+      "definition_admitted": true
+    },
+    {
+      "name": "crab",
+      "kind": "thing",
+      "group": "animals",
+      "synonyms": [
+        "crab",
+        "sea crab",
+        "crustacean crab",
+        "clawed crab",
+        "beach crab"
+      ],
+      "visual_definition": "a hard-shelled crab with pincer claws and side legs",
+      "definition_admitted": false
+    },
+    {
+      "name": "car",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "car",
+        "automobile",
+        "passenger car",
+        "motorcar",
+        "hatchback"
+      ],
+      "visual_definition": "a four-wheeled passenger car or automobile",
+      "definition_admitted": true
+    },
+    {
+      "name": "bus",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "bus",
+        "transit bus",
+        "coach bus",
+        "double-decker bus",
+        "school bus"
+      ],
+      "visual_definition": "a large multi-window passenger bus",
+      "definition_admitted": false
+    },
+    {
+      "name": "truck",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "truck",
+        "semi truck",
+        "freight truck"
+      ],
+      "visual_definition": "a heavy motor truck or lorry for hauling cargo",
+      "definition_admitted": false
+    },
+    {
+      "name": "van",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "van"
+      ],
+      "visual_definition": "a boxy enclosed motor van or minivan",
+      "definition_admitted": false
+    },
+    {
+      "name": "taxi",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "taxi",
+        "taxicab",
+        "city taxi"
+      ],
+      "visual_definition": "a street taxi or taxicab with roof sign",
+      "definition_admitted": false
+    },
+    {
+      "name": "ambulance",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "ambulance",
+        "emergency ambulance",
+        "paramedic ambulance"
+      ],
+      "visual_definition": "an emergency medical ambulance vehicle with sirens",
+      "definition_admitted": true
+    },
+    {
+      "name": "tractor",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "tractor",
+        "farm tractor",
+        "agricultural tractor",
+        "plow tractor"
+      ],
+      "visual_definition": "a heavy-wheeled agricultural farm tractor",
+      "definition_admitted": false
+    },
+    {
+      "name": "bulldozer",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "bulldozer",
+        "earthmover bulldozer",
+        "tracked bulldozer"
+      ],
+      "visual_definition": "a tracked yellow bulldozer with front metal blade",
+      "definition_admitted": false
+    },
+    {
+      "name": "excavator",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "excavator",
+        "digging excavator"
+      ],
+      "visual_definition": "a tracked construction excavator with articulated digging arm",
+      "definition_admitted": false
+    },
+    {
+      "name": "trailer",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "trailer",
+        "towed trailer",
+        "cargo trailer",
+        "semi-trailer"
+      ],
+      "visual_definition": "a wheeled cargo or camper trailer pulled by a vehicle",
+      "definition_admitted": false
+    },
+    {
+      "name": "bicycle",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "bicycle",
+        "pedal bike",
+        "road bicycle",
+        "mountain bike"
+      ],
+      "visual_definition": "a two-wheeled pedal bicycle with handlebars and frame",
+      "definition_admitted": false
+    },
+    {
+      "name": "motorcycle",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "motorcycle",
+        "motorbike"
+      ],
+      "visual_definition": "a motorized two-wheeled motorcycle",
+      "definition_admitted": true
+    },
+    {
+      "name": "scooter",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "scooter",
+        "kick scooter"
+      ],
+      "visual_definition": "a compact two-wheeled standing or motor scooter",
+      "definition_admitted": false
+    },
+    {
+      "name": "wheelchair",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "wheelchair",
+        "mobility wheelchair",
+        "medical wheelchair"
+      ],
+      "visual_definition": "a Mobility chair mounted on large side wheels",
+      "definition_admitted": false
+    },
+    {
+      "name": "stroller",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "stroller",
+        "baby stroller",
+        "pushchair"
+      ],
+      "visual_definition": "a wheeled push stroller or pram for a baby",
+      "definition_admitted": true
+    },
+    {
+      "name": "cart",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "cart",
+        "shopping cart"
+      ],
+      "visual_definition": "a wheeled pushcart, trolley, or handcart",
+      "definition_admitted": false
+    },
+    {
+      "name": "carriage",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "carriage"
+      ],
+      "visual_definition": "a wheeled horse-drawn carriage",
+      "definition_admitted": true
+    },
+    {
+      "name": "train",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "train"
+      ],
+      "visual_definition": "a railway train or locomotive on tracks",
+      "definition_admitted": false
+    },
+    {
+      "name": "tram",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "tram",
+        "streetcar",
+        "trolley car",
+        "light rail tram",
+        "city tram"
+      ],
+      "visual_definition": "an electric urban streetcar or tram on rails",
+      "definition_admitted": false
+    },
+    {
+      "name": "airplane",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "airplane",
+        "airliner",
+        "aircraft",
+        "aeroplane",
+        "plane"
+      ],
+      "visual_definition": "a winged airplane or jet aircraft",
+      "definition_admitted": true
+    },
+    {
+      "name": "helicopter",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "helicopter",
+        "rescue helicopter"
+      ],
+      "visual_definition": "a rotorcraft helicopter with overhead spinning blades",
+      "definition_admitted": false
+    },
+    {
+      "name": "boat",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "boat",
+        "small boat",
+        "watercraft boat"
+      ],
+      "visual_definition": "a small watercraft boat floating on water",
+      "definition_admitted": false
+    },
+    {
+      "name": "ship",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "ship",
+        "freighter ship",
+        "large ship"
+      ],
+      "visual_definition": "a large seagoing ship or marine vessel",
+      "definition_admitted": true
+    },
+    {
+      "name": "sailboat",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "sailboat",
+        "masted sailboat"
+      ],
+      "visual_definition": "a masted sailboat with tall fabric sails",
+      "definition_admitted": false
+    },
+    {
+      "name": "canoe",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "canoe",
+        "open canoe",
+        "wooden canoe"
+      ],
+      "visual_definition": "a narrow open-top canoe paddled on water",
+      "definition_admitted": false
+    },
+    {
+      "name": "kayak",
+      "kind": "thing",
+      "group": "vehicles",
+      "synonyms": [
+        "kayak",
+        "sea kayak"
+      ],
+      "visual_definition": "a sleek low closed-cockpit kayak with double paddle",
+      "definition_admitted": false
+    },
+    {
+      "name": "traffic light",
+      "kind": "thing",
+      "group": "street_objects",
+      "synonyms": [
+        "traffic light",
+        "stoplight",
+        "traffic signal"
+      ],
+      "visual_definition": "a roadside traffic signal light with red, yellow, and green lamps",
+      "definition_admitted": false
+    },
+    {
+      "name": "stop sign",
+      "kind": "thing",
+      "group": "street_objects",
+      "synonyms": [
+        "stop sign",
+        "road stop sign"
+      ],
+      "visual_definition": "a red octagonal street stop sign",
+      "definition_admitted": false
+    },
+    {
+      "name": "street sign",
+      "kind": "thing",
+      "group": "street_objects",
+      "synonyms": [
+        "street sign",
+        "road sign",
+        "signpost",
+        "directional street sign",
+        "traffic sign"
+      ],
+      "visual_definition": "a mounted street name or directional road sign",
+      "definition_admitted": true
+    },
+    {
+      "name": "streetlight",
+      "kind": "thing",
+      "group": "street_objects",
+      "synonyms": [
+        "streetlight",
+        "street lamp",
+        "roadside streetlamp"
+      ],
+      "visual_definition": "a tall outdoor lamppost or streetlight",
+      "definition_admitted": true
+    },
+    {
+      "name": "parking meter",
+      "kind": "thing",
+      "group": "street_objects",
+      "synonyms": [
+        "parking meter",
+        "coin parking meter"
+      ],
+      "visual_definition": "a curbside coin or digital parking meter on a post",
+      "definition_admitted": true
+    },
+    {
+      "name": "fire hydrant",
+      "kind": "thing",
+      "group": "street_objects",
+      "synonyms": [
+        "fire hydrant",
+        "hydrant",
+        "street hydrant"
+      ],
+      "visual_definition": "a short metal curbside fire hydrant with hose nozzles",
+      "definition_admitted": false
+    },
+    {
+      "name": "mailbox",
+      "kind": "thing",
+      "group": "street_objects",
+      "synonyms": [
+        "mailbox",
+        "postbox",
+        "letterbox",
+        "mail drop box"
+      ],
+      "visual_definition": "an outdoor postal mailbox or letterbox",
+      "definition_admitted": true
+    },
+    {
+      "name": "bench",
+      "kind": "thing",
+      "group": "street_objects",
+      "synonyms": [
+        "bench",
+        "park bench",
+        "wooden bench",
+        "outdoor seat bench"
+      ],
+      "visual_definition": "a long outdoor park or street seating bench",
+      "definition_admitted": false
+    },
+    {
+      "name": "trash can",
+      "kind": "thing",
+      "group": "street_objects",
+      "synonyms": [
+        "trash can",
+        "garbage bin",
+        "waste bin",
+        "rubbish bin"
+      ],
+      "visual_definition": "a cylindrical or rectangular trash can or waste bin",
+      "definition_admitted": true
+    },
+    {
+      "name": "bollard",
+      "kind": "thing",
+      "group": "street_objects",
+      "synonyms": [
+        "bollard",
+        "street bollard",
+        "security bollard"
+      ],
+      "visual_definition": "a short sturdy vertical street post or bollard",
+      "definition_admitted": true
+    },
+    {
+      "name": "traffic cone",
+      "kind": "thing",
+      "group": "street_objects",
+      "synonyms": [
+        "traffic cone",
+        "orange cone",
+        "safety cone"
+      ],
+      "visual_definition": "a bright orange conical road safety pylon",
+      "definition_admitted": false
+    },
+    {
+      "name": "flag",
+      "kind": "thing",
+      "group": "street_objects",
+      "synonyms": [
+        "flag",
+        "banner flag",
+        "pennant flag",
+        "flying flag",
+        "national flag"
+      ],
+      "visual_definition": "a cloth flag flying on a flagpole",
+      "definition_admitted": false
+    },
+    {
+      "name": "statue",
+      "kind": "thing",
+      "group": "street_objects",
+      "synonyms": [
+        "statue",
+        "sculpture monument",
+        "carved statue",
+        "bronze statue"
+      ],
+      "visual_definition": "a sculpted human or animal statue on a pedestal",
+      "definition_admitted": true
+    },
+    {
+      "name": "fountain",
+      "kind": "thing",
+      "group": "street_objects",
+      "synonyms": [
+        "fountain",
+        "water fountain",
+        "ornamental fountain"
+      ],
+      "visual_definition": "an ornamental outdoor basin fountain spraying water",
+      "definition_admitted": false
+    },
+    {
+      "name": "utility pole",
+      "kind": "thing",
+      "group": "street_objects",
+      "synonyms": [
+        "utility pole",
+        "power pole",
+        "electric pole"
+      ],
+      "visual_definition": "a tall wooden or metal utility pole carrying overhead wires",
+      "definition_admitted": false
+    },
+    {
+      "name": "crane",
+      "kind": "thing",
+      "group": "street_objects",
+      "synonyms": [
+        "crane",
+        "construction crane",
+        "tower crane",
+        "hoist crane"
+      ],
+      "visual_definition": "a tall steel construction crane with boom arm",
+      "definition_admitted": false
+    },
+    {
+      "name": "barrel",
+      "kind": "thing",
+      "group": "street_objects",
+      "synonyms": [
+        "barrel",
+        "wooden barrel",
+        "keg barrel"
+      ],
+      "visual_definition": "a cylindrical wooden cask or metal storage barrel",
+      "definition_admitted": false
+    },
+    {
+      "name": "chair",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "chair",
+        "seat chair",
+        "side chair"
+      ],
+      "visual_definition": "a single-person chair with seat, legs, and backrest",
+      "definition_admitted": false
+    },
+    {
+      "name": "armchair",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "armchair",
+        "lounge armchair",
+        "upholstered armchair"
+      ],
+      "visual_definition": "a cushioned single armchair with side armrests",
+      "definition_admitted": false
+    },
+    {
+      "name": "stool",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "stool",
+        "backless stool",
+        "wooden stool"
+      ],
+      "visual_definition": "a backless raised barstool or round seat stool",
+      "definition_admitted": false
+    },
+    {
+      "name": "sofa",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "sofa",
+        "couch",
+        "settee",
+        "living room sofa"
+      ],
+      "visual_definition": "an upholstered multi-seat sofa or couch with cushions",
+      "definition_admitted": false
+    },
+    {
+      "name": "bed",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "bed",
+        "bedroom bed",
+        "double bed"
+      ],
+      "visual_definition": "a bedroom bed frame with headboard and bedding",
+      "definition_admitted": false
+    },
+    {
+      "name": "mattress",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "mattress",
+        "bed mattress",
+        "foam mattress",
+        "padded mattress"
+      ],
+      "visual_definition": "a thick rectangular padded sleeping mattress",
+      "definition_admitted": true
+    },
+    {
+      "name": "pillow",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "pillow",
+        "head pillow"
+      ],
+      "visual_definition": "a soft rectangular head pillow on a bed",
+      "definition_admitted": false
+    },
+    {
+      "name": "cushion",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "cushion"
+      ],
+      "visual_definition": "a decorative padded seat or throw cushion",
+      "definition_admitted": false
+    },
+    {
+      "name": "table",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "table"
+      ],
+      "visual_definition": "a flat-topped piece of table furniture on legs",
+      "definition_admitted": false
+    },
+    {
+      "name": "dining table",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "dining table",
+        "kitchen dining table"
+      ],
+      "visual_definition": "a large dining room or kitchen meal table",
+      "definition_admitted": true
+    },
+    {
+      "name": "desk",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "desk",
+        "writing desk",
+        "office desk",
+        "study desk",
+        "workstation desk"
+      ],
+      "visual_definition": "a work or study desk with drawers or computer space",
+      "definition_admitted": false
+    },
+    {
+      "name": "cabinet",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "cabinet",
+        "storage cabinet",
+        "kitchen cabinet"
+      ],
+      "visual_definition": "a shelved wooden or metal storage cabinet with doors",
+      "definition_admitted": false
+    },
+    {
+      "name": "wardrobe",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "wardrobe",
+        "clothes closet",
+        "tall wardrobe"
+      ],
+      "visual_definition": "a tall standing clothes wardrobe or armoire",
+      "definition_admitted": true
+    },
+    {
+      "name": "dresser",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "dresser",
+        "bureau dresser",
+        "bedroom dresser"
+      ],
+      "visual_definition": "a waist-high bedroom dresser with stacked drawers",
+      "definition_admitted": false
+    },
+    {
+      "name": "bookshelf",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "bookshelf",
+        "bookcase"
+      ],
+      "visual_definition": "a multi-tiered bookshelf holding rows of books",
+      "definition_admitted": false
+    },
+    {
+      "name": "rack",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "rack",
+        "storage rack",
+        "display rack",
+        "metal rack"
+      ],
+      "visual_definition": "an open frame rack for hanging or holding items",
+      "definition_admitted": false
+    },
+    {
+      "name": "lamp",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "lamp",
+        "table lamp",
+        "floor lamp",
+        "desk lamp",
+        "lampshade light"
+      ],
+      "visual_definition": "an indoor electric table or floor lamp with shade",
+      "definition_admitted": false
+    },
+    {
+      "name": "chandelier",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "chandelier",
+        "crystal chandelier",
+        "hanging chandelier"
+      ],
+      "visual_definition": "an ornate branched light fixture hanging from a ceiling",
+      "definition_admitted": false
+    },
+    {
+      "name": "ceiling fan",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "ceiling fan",
+        "rotating ceiling fan"
+      ],
+      "visual_definition": "a ceiling-mounted fan with wide rotating blades",
+      "definition_admitted": true
+    },
+    {
+      "name": "mirror",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "mirror",
+        "wall mirror",
+        "vanity mirror"
+      ],
+      "visual_definition": "a reflective glass mirror mounted in a frame",
+      "definition_admitted": false
+    },
+    {
+      "name": "picture frame",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "picture frame",
+        "photo frame",
+        "framed photograph"
+      ],
+      "visual_definition": "a rectangular decorative picture or photo frame",
+      "definition_admitted": true
+    },
+    {
+      "name": "painting",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "painting",
+        "canvas painting",
+        "oil painting"
+      ],
+      "visual_definition": "a painted artistic canvas or framed painting",
+      "definition_admitted": true
+    },
+    {
+      "name": "poster",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "poster",
+        "printed poster",
+        "placard poster",
+        "advertisement poster"
+      ],
+      "visual_definition": "a printed paper poster or graphic sign on a wall",
+      "definition_admitted": true
+    },
+    {
+      "name": "clock",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "clock",
+        "wall clock",
+        "analog clock",
+        "clock face"
+      ],
+      "visual_definition": "a round or square timepiece clock showing hours and hands",
+      "definition_admitted": false
+    },
+    {
+      "name": "vase",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "vase",
+        "flower vase",
+        "ceramic vase",
+        "porcelain vase"
+      ],
+      "visual_definition": "a decorative narrow-necked vase for cut flowers",
+      "definition_admitted": false
+    },
+    {
+      "name": "flowerpot",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "flowerpot"
+      ],
+      "visual_definition": "a clay or ceramic flowerpot holding soil and plants",
+      "definition_admitted": false
+    },
+    {
+      "name": "houseplant",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "houseplant",
+        "indoor plant"
+      ],
+      "visual_definition": "a leafy indoor potted houseplant",
+      "definition_admitted": true
+    },
+    {
+      "name": "candle",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "candle",
+        "wax candle",
+        "lit candle",
+        "taper candle"
+      ],
+      "visual_definition": "a cylindrical wax candle with a wick or flame",
+      "definition_admitted": true
+    },
+    {
+      "name": "fireplace",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "fireplace",
+        "indoor fireplace"
+      ],
+      "visual_definition": "a brick or stone indoor hearth fireplace",
+      "definition_admitted": true
+    },
+    {
+      "name": "radiator",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "radiator",
+        "heating radiator",
+        "wall radiator"
+      ],
+      "visual_definition": "a ribbed metal wall heating radiator",
+      "definition_admitted": false
+    },
+    {
+      "name": "sink",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "sink",
+        "kitchen sink",
+        "bathroom sink",
+        "basin sink"
+      ],
+      "visual_definition": "a plumbed bathroom washbasin or kitchen sink bowl",
+      "definition_admitted": true
+    },
+    {
+      "name": "faucet",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "faucet",
+        "water tap",
+        "plumbing faucet"
+      ],
+      "visual_definition": "a metal water tap or faucet spout over a sink",
+      "definition_admitted": true
+    },
+    {
+      "name": "bathtub",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "bathtub",
+        "soaking tub",
+        "porcelain bathtub"
+      ],
+      "visual_definition": "a large bathroom soaking bathtub",
+      "definition_admitted": true
+    },
+    {
+      "name": "shower",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "shower",
+        "shower stall",
+        "bathroom shower"
+      ],
+      "visual_definition": "a bathroom shower stall or overhead showerhead",
+      "definition_admitted": false
+    },
+    {
+      "name": "toilet",
+      "kind": "thing",
+      "group": "furniture_and_fixtures",
+      "synonyms": [
+        "toilet",
+        "lavatory toilet",
+        "flush toilet"
+      ],
+      "visual_definition": "a white ceramic bathroom flush toilet with tank and lid",
+      "definition_admitted": false
+    },
+    {
+      "name": "television",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "television",
+        "tv",
+        "tv set",
+        "flatscreen tv",
+        "wide television"
+      ],
+      "visual_definition": "a living-room flatscreen television set",
+      "definition_admitted": true
+    },
+    {
+      "name": "monitor",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "monitor",
+        "computer monitor",
+        "lcd display monitor"
+      ],
+      "visual_definition": "a desktop computer display monitor on a stand",
+      "definition_admitted": false
+    },
+    {
+      "name": "laptop",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "laptop",
+        "notebook computer",
+        "laptop computer",
+        "portable laptop"
+      ],
+      "visual_definition": "a hinged portable laptop computer with screen and keyboard",
+      "definition_admitted": false
+    },
+    {
+      "name": "keyboard",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "keyboard",
+        "computer keyboard",
+        "typing keyboard"
+      ],
+      "visual_definition": "a rectangular computer typing keyboard with keys",
+      "definition_admitted": true
+    },
+    {
+      "name": "computer mouse",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "computer mouse",
+        "wireless mouse"
+      ],
+      "visual_definition": "a handheld desktop computer pointing mouse",
+      "definition_admitted": true
+    },
+    {
+      "name": "tablet",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "tablet",
+        "ipad",
+        "tablet computer",
+        "touchscreen tablet"
+      ],
+      "visual_definition": "a flat handheld touchscreen tablet device",
+      "definition_admitted": true
+    },
+    {
+      "name": "cell phone",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "cell phone",
+        "smartphone",
+        "mobile phone"
+      ],
+      "visual_definition": "a handheld touchscreen smartphone or cell phone",
+      "definition_admitted": true
+    },
+    {
+      "name": "telephone",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "telephone"
+      ],
+      "visual_definition": "a corded landline desk telephone with handset",
+      "definition_admitted": false
+    },
+    {
+      "name": "camera",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "camera",
+        "digital camera",
+        "dslr camera",
+        "photo camera",
+        "video camera"
+      ],
+      "visual_definition": "a photographic camera body with optical lens",
+      "definition_admitted": true
+    },
+    {
+      "name": "tripod",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "tripod",
+        "photo tripod"
+      ],
+      "visual_definition": "a three-legged adjustable camera stand tripod",
+      "definition_admitted": false
+    },
+    {
+      "name": "printer",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "printer",
+        "office printer",
+        "inkjet printer",
+        "laser printer"
+      ],
+      "visual_definition": "a desktop or office paper printer",
+      "definition_admitted": true
+    },
+    {
+      "name": "projector",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "projector",
+        "video projector",
+        "digital projector"
+      ],
+      "visual_definition": "an optical video projector with front projection lens",
+      "definition_admitted": true
+    },
+    {
+      "name": "speaker",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "speaker",
+        "loudspeaker",
+        "audio speaker",
+        "sound speaker"
+      ],
+      "visual_definition": "an audio loudspeaker box with speaker cones",
+      "definition_admitted": false
+    },
+    {
+      "name": "headphones",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "headphones",
+        "headset",
+        "earphones",
+        "over-ear headphones"
+      ],
+      "visual_definition": "a pair of audio headphones with headband and earcups",
+      "definition_admitted": false
+    },
+    {
+      "name": "microphone",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "microphone",
+        "vocal microphone",
+        "stand microphone"
+      ],
+      "visual_definition": "a handheld or stand audio microphone",
+      "definition_admitted": true
+    },
+    {
+      "name": "remote",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "remote",
+        "remote control"
+      ],
+      "visual_definition": "a small button-covered handheld remote control",
+      "definition_admitted": false
+    },
+    {
+      "name": "refrigerator",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "refrigerator",
+        "fridge",
+        "kitchen fridge",
+        "freezer refrigerator"
+      ],
+      "visual_definition": "a tall upright kitchen refrigerator appliance",
+      "definition_admitted": false
+    },
+    {
+      "name": "oven",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "oven",
+        "baking oven",
+        "kitchen oven",
+        "wall oven",
+        "roasting oven"
+      ],
+      "visual_definition": "an enclosed kitchen baking oven with glass door",
+      "definition_admitted": false
+    },
+    {
+      "name": "stove",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "stove",
+        "gas stove",
+        "burner stove"
+      ],
+      "visual_definition": "a kitchen cooking stove or range with top burners",
+      "definition_admitted": false
+    },
+    {
+      "name": "microwave",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "microwave",
+        "microwave oven",
+        "countertop microwave"
+      ],
+      "visual_definition": "a compact boxy countertop microwave oven",
+      "definition_admitted": false
+    },
+    {
+      "name": "toaster",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "toaster",
+        "bread toaster",
+        "slot toaster",
+        "kitchen toaster"
+      ],
+      "visual_definition": "a small countertop slot toaster for bread",
+      "definition_admitted": false
+    },
+    {
+      "name": "blender",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "blender",
+        "kitchen blender",
+        "food blender"
+      ],
+      "visual_definition": "an electric countertop pitcher blender",
+      "definition_admitted": false
+    },
+    {
+      "name": "coffee maker",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "coffee maker",
+        "coffee machine",
+        "espresso machine"
+      ],
+      "visual_definition": "a countertop coffee maker or espresso machine",
+      "definition_admitted": true
+    },
+    {
+      "name": "kettle",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "kettle",
+        "water kettle",
+        "teapot kettle"
+      ],
+      "visual_definition": "a spouted boiling kettle with handle",
+      "definition_admitted": true
+    },
+    {
+      "name": "washing machine",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "washing machine",
+        "laundry washer",
+        "clothes washer"
+      ],
+      "visual_definition": "a drum laundry washing machine appliance",
+      "definition_admitted": true
+    },
+    {
+      "name": "vacuum cleaner",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "vacuum cleaner",
+        "floor vacuum"
+      ],
+      "visual_definition": "a household suction vacuum cleaner",
+      "definition_admitted": true
+    },
+    {
+      "name": "hair dryer",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "hair dryer",
+        "blow dryer",
+        "handheld hairdryer"
+      ],
+      "visual_definition": "a handheld nozzle blow hair dryer",
+      "definition_admitted": true
+    },
+    {
+      "name": "fan",
+      "kind": "thing",
+      "group": "appliances_and_electronics",
+      "synonyms": [
+        "fan",
+        "standing fan"
+      ],
+      "visual_definition": "a portable caged-blade electric air fan",
+      "definition_admitted": false
+    },
+    {
+      "name": "bottle",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "bottle",
+        "glass bottle",
+        "water bottle",
+        "beverage bottle"
+      ],
+      "visual_definition": "a narrow-necked glass or plastic liquid bottle",
+      "definition_admitted": true
+    },
+    {
+      "name": "wine glass",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "wine glass",
+        "champagne glass"
+      ],
+      "visual_definition": "a clear stemmed drinking wine glass",
+      "definition_admitted": true
+    },
+    {
+      "name": "cup",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "cup",
+        "drinking cup",
+        "small cup"
+      ],
+      "visual_definition": "a small open drinking cup without a heavy mug handle",
+      "definition_admitted": false
+    },
+    {
+      "name": "mug",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "mug",
+        "ceramic mug",
+        "handled mug"
+      ],
+      "visual_definition": "a sturdy cylindrical ceramic coffee mug with side handle",
+      "definition_admitted": false
+    },
+    {
+      "name": "pitcher",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "pitcher",
+        "water pitcher"
+      ],
+      "visual_definition": "a handled pouring pitcher or jug with spout",
+      "definition_admitted": false
+    },
+    {
+      "name": "can",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "can"
+      ],
+      "visual_definition": "a cylindrical metal soda or tin can",
+      "definition_admitted": false
+    },
+    {
+      "name": "jar",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "jar",
+        "mason jar",
+        "storage jar"
+      ],
+      "visual_definition": "a wide-mouthed cylindrical glass jar",
+      "definition_admitted": false
+    },
+    {
+      "name": "bowl",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "bowl",
+        "soup bowl",
+        "salad bowl",
+        "ceramic bowl",
+        "mixing bowl"
+      ],
+      "visual_definition": "a round concave dish bowl for food",
+      "definition_admitted": true
+    },
+    {
+      "name": "plate",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "plate",
+        "dinner plate",
+        "dish plate",
+        "ceramic plate",
+        "serving plate"
+      ],
+      "visual_definition": "a flat round dinner plate or dish",
+      "definition_admitted": true
+    },
+    {
+      "name": "tray",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "tray",
+        "serving tray"
+      ],
+      "visual_definition": "a flat rimmed serving tray",
+      "definition_admitted": false
+    },
+    {
+      "name": "pot",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "pot",
+        "cooking pot"
+      ],
+      "visual_definition": "a deep two-handled metal cooking pot",
+      "definition_admitted": false
+    },
+    {
+      "name": "pan",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "pan",
+        "saute pan"
+      ],
+      "visual_definition": "a shallow long-handled frying pan or skillet",
+      "definition_admitted": false
+    },
+    {
+      "name": "cutting board",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "cutting board",
+        "chopping board",
+        "wooden cutting board"
+      ],
+      "visual_definition": "a flat wooden or plastic kitchen chopping board",
+      "definition_admitted": true
+    },
+    {
+      "name": "knife",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "knife",
+        "kitchen knife",
+        "table knife",
+        "chef knife",
+        "blade knife"
+      ],
+      "visual_definition": "a handheld cutting knife with blade and handle",
+      "definition_admitted": false
+    },
+    {
+      "name": "fork",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "fork",
+        "dinner fork",
+        "table fork",
+        "pronged fork"
+      ],
+      "visual_definition": "a pronged metal eating fork",
+      "definition_admitted": true
+    },
+    {
+      "name": "spoon",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "spoon",
+        "tablespoon",
+        "teaspoon",
+        "soup spoon"
+      ],
+      "visual_definition": "a shallow oval-bowled eating or stirring spoon",
+      "definition_admitted": false
+    },
+    {
+      "name": "chopsticks",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "chopsticks",
+        "pair of chopsticks",
+        "wooden chopsticks",
+        "eating chopsticks"
+      ],
+      "visual_definition": "a pair of slender wooden or bamboo chopsticks",
+      "definition_admitted": false
+    },
+    {
+      "name": "box",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "box",
+        "carton box",
+        "storage box",
+        "shipping box"
+      ],
+      "visual_definition": "a rectangular carton or storage box",
+      "definition_admitted": true
+    },
+    {
+      "name": "basket",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "basket",
+        "wicker basket",
+        "woven basket"
+      ],
+      "visual_definition": "a woven wicker or wire carrying basket",
+      "definition_admitted": true
+    },
+    {
+      "name": "bucket",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "bucket"
+      ],
+      "visual_definition": "a cylindrical open-top bucket or pail with bail handle",
+      "definition_admitted": false
+    },
+    {
+      "name": "bag",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "bag"
+      ],
+      "visual_definition": "a flexible carrying sack, tote, or shopping bag",
+      "definition_admitted": false
+    },
+    {
+      "name": "backpack",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "backpack",
+        "rucksack",
+        "school backpack",
+        "daypack"
+      ],
+      "visual_definition": "a two-strap shoulder backpack or rucksack",
+      "definition_admitted": true
+    },
+    {
+      "name": "handbag",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "handbag"
+      ],
+      "visual_definition": "a handheld or shoulder fashion handbag or purse",
+      "definition_admitted": true
+    },
+    {
+      "name": "suitcase",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "suitcase",
+        "luggage",
+        "rolling suitcase"
+      ],
+      "visual_definition": "a rigid rectangular travel suitcase or wheeled luggage",
+      "definition_admitted": true
+    },
+    {
+      "name": "book",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "book",
+        "hardcover book",
+        "paperback book",
+        "novel book",
+        "open book"
+      ],
+      "visual_definition": "a bound printed book with pages and cover",
+      "definition_admitted": true
+    },
+    {
+      "name": "newspaper",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "newspaper",
+        "daily newspaper"
+      ],
+      "visual_definition": "a folded printed newsprint newspaper",
+      "definition_admitted": true
+    },
+    {
+      "name": "magazine",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "magazine",
+        "glossy magazine",
+        "periodical magazine",
+        "illustrated magazine"
+      ],
+      "visual_definition": "a glossy color-printed magazine booklet",
+      "definition_admitted": false
+    },
+    {
+      "name": "pen",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "pen",
+        "ballpoint pen",
+        "fountain pen",
+        "ink pen",
+        "writing pen"
+      ],
+      "visual_definition": "a slender handheld ink writing pen",
+      "definition_admitted": false
+    },
+    {
+      "name": "scissors",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "scissors",
+        "pair of scissors",
+        "craft scissors"
+      ],
+      "visual_definition": "twin-bladed finger-ring cutting scissors",
+      "definition_admitted": false
+    },
+    {
+      "name": "broom",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "broom",
+        "sweeping broom",
+        "long-handled broom"
+      ],
+      "visual_definition": "a long-handled floor sweeping broom",
+      "definition_admitted": false
+    },
+    {
+      "name": "brush",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "brush",
+        "scrub brush",
+        "bristle brush"
+      ],
+      "visual_definition": "a handheld bristle brush",
+      "definition_admitted": true
+    },
+    {
+      "name": "toothbrush",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "toothbrush",
+        "dental toothbrush",
+        "bristle toothbrush"
+      ],
+      "visual_definition": "a small narrow-handled bristle toothbrush",
+      "definition_admitted": true
+    },
+    {
+      "name": "sponge",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "sponge",
+        "porous sponge"
+      ],
+      "visual_definition": "a soft porous cleaning sponge block",
+      "definition_admitted": false
+    },
+    {
+      "name": "towel",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "towel",
+        "bath towel",
+        "hand towel",
+        "folded terry towel"
+      ],
+      "visual_definition": "a soft absorbent cloth bath or hand towel",
+      "definition_admitted": true
+    },
+    {
+      "name": "hammer",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "hammer",
+        "carpenter hammer"
+      ],
+      "visual_definition": "a handheld striking tool hammer with metal head",
+      "definition_admitted": false
+    },
+    {
+      "name": "wrench",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "wrench"
+      ],
+      "visual_definition": "a metal gripping spanner or wrench tool",
+      "definition_admitted": false
+    },
+    {
+      "name": "screwdriver",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "screwdriver",
+        "hand screwdriver",
+        "phillips screwdriver",
+        "flathead screwdriver"
+      ],
+      "visual_definition": "a handheld shafted tool screwdriver",
+      "definition_admitted": true
+    },
+    {
+      "name": "drill",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "drill"
+      ],
+      "visual_definition": "a pistol-grip electric power drill",
+      "definition_admitted": false
+    },
+    {
+      "name": "saw",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "saw"
+      ],
+      "visual_definition": "a toothed metal cutting saw",
+      "definition_admitted": false
+    },
+    {
+      "name": "shovel",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "shovel",
+        "digging shovel",
+        "snow shovel"
+      ],
+      "visual_definition": "a long-handled digging shovel or spade with scoop blade",
+      "definition_admitted": false
+    },
+    {
+      "name": "ladder",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "ladder",
+        "rung ladder",
+        "extension ladder"
+      ],
+      "visual_definition": "a portable climbing ladder with horizontal rungs",
+      "definition_admitted": false
+    },
+    {
+      "name": "rope",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "rope",
+        "coiled rope",
+        "braided cord rope"
+      ],
+      "visual_definition": "a thick twisted fiber rope or cord",
+      "definition_admitted": true
+    },
+    {
+      "name": "chain",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools",
+      "synonyms": [
+        "chain",
+        "metal chain",
+        "iron chain",
+        "linked chain"
+      ],
+      "visual_definition": "a series of connected metal chain links",
+      "definition_admitted": false
+    },
+    {
+      "name": "hat",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "hat",
+        "sun hat",
+        "brim hat",
+        "beanie hat",
+        "fedora hat"
+      ],
+      "visual_definition": "a head-covering cap or brimmed hat",
+      "definition_admitted": true
+    },
+    {
+      "name": "helmet",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "helmet",
+        "safety helmet",
+        "bike helmet"
+      ],
+      "visual_definition": "a hard protective head helmet",
+      "definition_admitted": true
+    },
+    {
+      "name": "glasses",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "glasses",
+        "eyeglasses",
+        "spectacles",
+        "sunglasses",
+        "eyewear"
+      ],
+      "visual_definition": "a pair of framed optical glasses or sunglasses",
+      "definition_admitted": true
+    },
+    {
+      "name": "tie",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "tie",
+        "necktie",
+        "silk tie"
+      ],
+      "visual_definition": "a formal cloth necktie worn at the collar",
+      "definition_admitted": true
+    },
+    {
+      "name": "scarf",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "scarf",
+        "neck scarf",
+        "knitted scarf"
+      ],
+      "visual_definition": "a fabric scarf wrapped around the neck",
+      "definition_admitted": true
+    },
+    {
+      "name": "shirt",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "shirt",
+        "t-shirt",
+        "button-down shirt",
+        "blouse shirt"
+      ],
+      "visual_definition": "an upper-body sleeved shirt or t-shirt",
+      "definition_admitted": true
+    },
+    {
+      "name": "jacket",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "jacket",
+        "bomber jacket",
+        "blazer jacket"
+      ],
+      "visual_definition": "a waist-length sleeved outer jacket or blazer",
+      "definition_admitted": false
+    },
+    {
+      "name": "coat",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "coat",
+        "overcoat",
+        "trench coat",
+        "winter coat",
+        "long coat"
+      ],
+      "visual_definition": "a heavy long outer coat or overcoat",
+      "definition_admitted": false
+    },
+    {
+      "name": "dress",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "dress",
+        "gown",
+        "frock",
+        "skirted dress",
+        "evening dress"
+      ],
+      "visual_definition": "a one-piece garment dress with bodice and skirt",
+      "definition_admitted": false
+    },
+    {
+      "name": "pants",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "pants",
+        "trousers",
+        "denim pants"
+      ],
+      "visual_definition": "two-legged trousers, jeans, or pants",
+      "definition_admitted": true
+    },
+    {
+      "name": "glove",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "glove",
+        "hand glove",
+        "leather glove"
+      ],
+      "visual_definition": "a fitted covering glove worn on the hand",
+      "definition_admitted": true
+    },
+    {
+      "name": "shoe",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "shoe",
+        "sneaker",
+        "running shoe",
+        "footwear shoe"
+      ],
+      "visual_definition": "a low-cut athletic sneaker or leather shoe",
+      "definition_admitted": true
+    },
+    {
+      "name": "boot",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "boot",
+        "work boot"
+      ],
+      "visual_definition": "a high-cut sturdy footwear boot covering the ankle",
+      "definition_admitted": false
+    },
+    {
+      "name": "umbrella",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "umbrella",
+        "parasol",
+        "rain umbrella",
+        "open canopy umbrella"
+      ],
+      "visual_definition": "a handheld folding canopy umbrella",
+      "definition_admitted": false
+    },
+    {
+      "name": "watch",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "watch",
+        "wristwatch",
+        "strap watch"
+      ],
+      "visual_definition": "a small timepiece wristwatch with band",
+      "definition_admitted": true
+    },
+    {
+      "name": "ball",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "ball"
+      ],
+      "visual_definition": "a spherical toy or game ball",
+      "definition_admitted": false
+    },
+    {
+      "name": "sports ball",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "sports ball",
+        "soccer ball"
+      ],
+      "visual_definition": "an athletic soccer ball, basketball, or tennis ball",
+      "definition_admitted": true
+    },
+    {
+      "name": "tennis racket",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "tennis racket",
+        "stringed tennis racquet"
+      ],
+      "visual_definition": "a handled oval-frame stringed tennis racket",
+      "definition_admitted": true
+    },
+    {
+      "name": "baseball bat",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "baseball bat",
+        "wooden baseball bat"
+      ],
+      "visual_definition": "a smooth club-shaped wooden or metal baseball bat",
+      "definition_admitted": true
+    },
+    {
+      "name": "skateboard",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "skateboard",
+        "wheeled skateboard deck"
+      ],
+      "visual_definition": "a narrow wooden skateboard deck on four small wheels",
+      "definition_admitted": false
+    },
+    {
+      "name": "surfboard",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "surfboard",
+        "wave surfboard",
+        "long surfboard"
+      ],
+      "visual_definition": "a sleek elongated buoyant surfboard for riding waves",
+      "definition_admitted": false
+    },
+    {
+      "name": "snowboard",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "snowboard",
+        "winter snowboard",
+        "bound snowboard"
+      ],
+      "visual_definition": "a wide flat winter snowboard with foot bindings",
+      "definition_admitted": false
+    },
+    {
+      "name": "skis",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "skis",
+        "pair of skis",
+        "snow skis",
+        "alpine skis"
+      ],
+      "visual_definition": "a pair of long narrow snow skis",
+      "definition_admitted": true
+    },
+    {
+      "name": "frisbee",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "frisbee"
+      ],
+      "visual_definition": "a round flat plastic flying frisbee disc",
+      "definition_admitted": false
+    },
+    {
+      "name": "kite",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "kite",
+        "flying kite",
+        "diamond kite"
+      ],
+      "visual_definition": "a lightweight colorful tethered kite flying in the air",
+      "definition_admitted": false
+    },
+    {
+      "name": "teddy bear",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "teddy bear",
+        "stuffed teddy bear"
+      ],
+      "visual_definition": "a soft plush stuffed toy teddy bear",
+      "definition_admitted": true
+    },
+    {
+      "name": "doll",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "doll",
+        "toy doll",
+        "figurine doll",
+        "play doll"
+      ],
+      "visual_definition": "a small human-like toy doll",
+      "definition_admitted": true
+    },
+    {
+      "name": "balloon",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "balloon",
+        "party balloon",
+        "inflated balloon",
+        "helium balloon"
+      ],
+      "visual_definition": "an inflated colorful rubber or foil balloon",
+      "definition_admitted": false
+    },
+    {
+      "name": "guitar",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "guitar",
+        "acoustic guitar",
+        "electric guitar",
+        "six-string guitar"
+      ],
+      "visual_definition": "a fretted stringed musical guitar",
+      "definition_admitted": true
+    },
+    {
+      "name": "piano",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "piano",
+        "grand piano",
+        "upright piano"
+      ],
+      "visual_definition": "a large acoustic or digital musical piano with black and white keys",
+      "definition_admitted": false
+    },
+    {
+      "name": "apple",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "apple",
+        "red apple"
+      ],
+      "visual_definition": "a round crisp red or green apple fruit",
+      "definition_admitted": false
+    },
+    {
+      "name": "banana",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "banana",
+        "yellow banana",
+        "ripe banana"
+      ],
+      "visual_definition": "a curved yellow banana fruit",
+      "definition_admitted": false
+    },
+    {
+      "name": "orange",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "orange",
+        "citrus orange",
+        "tangerine orange"
+      ],
+      "visual_definition": "a round dimpled orange citrus fruit",
+      "definition_admitted": false
+    },
+    {
+      "name": "carrot",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "carrot",
+        "root carrot",
+        "raw carrot"
+      ],
+      "visual_definition": "a tapered orange root vegetable carrot",
+      "definition_admitted": false
+    },
+    {
+      "name": "broccoli",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "broccoli",
+        "green broccoli",
+        "broccoli floret"
+      ],
+      "visual_definition": "a green tree-like vegetable broccoli head",
+      "definition_admitted": false
+    },
+    {
+      "name": "sandwich",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "sandwich",
+        "sub sandwich",
+        "bread sandwich"
+      ],
+      "visual_definition": "sliced bread sandwich filled with meat, cheese, or vegetables",
+      "definition_admitted": false
+    },
+    {
+      "name": "pizza",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "pizza",
+        "pizza pie",
+        "pizza slice",
+        "cheese pizza"
+      ],
+      "visual_definition": "a baked flatbread pizza topped with tomato sauce and cheese",
+      "definition_admitted": false
+    },
+    {
+      "name": "hot dog",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "hot dog",
+        "sausage hotdog"
+      ],
+      "visual_definition": "a grilled sausage hot dog inside a split bun",
+      "definition_admitted": false
+    },
+    {
+      "name": "cake",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "cake",
+        "birthday cake",
+        "frosted cake",
+        "pastry cake"
+      ],
+      "visual_definition": "a baked frosted dessert cake",
+      "definition_admitted": true
+    },
+    {
+      "name": "donut",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food",
+      "synonyms": [
+        "donut",
+        "doughnut",
+        "glazed donut"
+      ],
+      "visual_definition": "a ring-shaped fried glazed doughnut",
+      "definition_admitted": false
+    },
+    {
+      "name": "sky",
+      "kind": "stuff",
+      "group": "sky_and_atmosphere",
+      "synonyms": [
+        "sky",
+        "open sky",
+        "blue sky",
+        "daytime sky"
+      ],
+      "visual_definition": "the open overhead expanse of sky",
+      "definition_admitted": false
+    },
+    {
+      "name": "cloud",
+      "kind": "stuff",
+      "group": "sky_and_atmosphere",
+      "synonyms": [
+        "cloud",
+        "cumulus cloud",
+        "fluffy cloud"
+      ],
+      "visual_definition": "white or gray atmospheric clouds in the sky",
+      "definition_admitted": false
+    },
+    {
+      "name": "fog",
+      "kind": "stuff",
+      "group": "sky_and_atmosphere",
+      "synonyms": [
+        "fog",
+        "thick fog",
+        "dense fog"
+      ],
+      "visual_definition": "dense low-lying white atmospheric fog obscuring distance",
+      "definition_admitted": true
+    },
+    {
+      "name": "mist",
+      "kind": "stuff",
+      "group": "sky_and_atmosphere",
+      "synonyms": [
+        "mist",
+        "light mist"
+      ],
+      "visual_definition": "fine wispy water mist hanging softly in the air",
+      "definition_admitted": false
+    },
+    {
+      "name": "shore",
+      "kind": "stuff",
+      "group": "sky_and_atmosphere",
+      "synonyms": [
+        "shore",
+        "shoreline"
+      ],
+      "visual_definition": "the land shoreline along the edge of a sea or lake",
+      "definition_admitted": false
+    },
+    {
+      "name": "embankment",
+      "kind": "stuff",
+      "group": "sky_and_atmosphere",
+      "synonyms": [
+        "embankment",
+        "levee embankment"
+      ],
+      "visual_definition": "a raised sloping earth or stone embankment",
+      "definition_admitted": true
+    },
+    {
+      "name": "tree",
+      "kind": "stuff",
+      "group": "vegetation",
+      "synonyms": [
+        "tree",
+        "woody tree"
+      ],
+      "visual_definition": "a tall woody tree with trunk, branches, and canopy",
+      "definition_admitted": false
+    },
+    {
+      "name": "palm tree",
+      "kind": "stuff",
+      "group": "vegetation",
+      "synonyms": [
+        "palm tree",
+        "coconut palm",
+        "tropical palm tree",
+        "frond palm"
+      ],
+      "visual_definition": "a tall tropical palm tree with crown of fan or feather fronds",
+      "definition_admitted": false
+    },
+    {
+      "name": "branch",
+      "kind": "stuff",
+      "group": "vegetation",
+      "synonyms": [
+        "branch"
+      ],
+      "visual_definition": "woody tree branches or limbs",
+      "definition_admitted": false
+    },
+    {
+      "name": "leaf",
+      "kind": "stuff",
+      "group": "vegetation",
+      "synonyms": [
+        "leaf",
+        "green leaf"
+      ],
+      "visual_definition": "individual flat plant or tree leaves",
+      "definition_admitted": false
+    },
+    {
+      "name": "foliage",
+      "kind": "stuff",
+      "group": "vegetation",
+      "synonyms": [
+        "foliage",
+        "dense foliage"
+      ],
+      "visual_definition": "clusters of dense green leafy foliage",
+      "definition_admitted": false
+    },
+    {
+      "name": "bush",
+      "kind": "stuff",
+      "group": "vegetation",
+      "synonyms": [
+        "bush"
+      ],
+      "visual_definition": "a rounded low-growing leafy bush",
+      "definition_admitted": false
+    },
+    {
+      "name": "shrub",
+      "kind": "stuff",
+      "group": "vegetation",
+      "synonyms": [
+        "shrub",
+        "shrubbery",
+        "woody shrub",
+        "ornamental shrub"
+      ],
+      "visual_definition": "low woody ornamental shrubs or shrubbery",
+      "definition_admitted": false
+    },
+    {
+      "name": "hedge",
+      "kind": "stuff",
+      "group": "vegetation",
+      "synonyms": [
+        "hedge",
+        "trimmed hedge"
+      ],
+      "visual_definition": "a neatly trimmed linear row of green hedge",
+      "definition_admitted": false
+    },
+    {
+      "name": "grass",
+      "kind": "stuff",
+      "group": "vegetation",
+      "synonyms": [
+        "grass",
+        "green grass",
+        "turf grass"
+      ],
+      "visual_definition": "ground covered with blades of green or dry grass",
+      "definition_admitted": false
+    },
+    {
+      "name": "lawn",
+      "kind": "stuff",
+      "group": "vegetation",
+      "synonyms": [
+        "lawn",
+        "mowed lawn",
+        "manicured lawn"
+      ],
+      "visual_definition": "a mowed flat domestic grass lawn",
+      "definition_admitted": false
+    },
+    {
+      "name": "meadow",
+      "kind": "stuff",
+      "group": "vegetation",
+      "synonyms": [
+        "meadow"
+      ],
+      "visual_definition": "an open rural pasture or wildflower meadow",
+      "definition_admitted": false
+    },
+    {
+      "name": "moss",
+      "kind": "stuff",
+      "group": "vegetation",
+      "synonyms": [
+        "moss",
+        "green moss",
+        "velvety moss"
+      ],
+      "visual_definition": "soft damp green moss covering rocks or bark",
+      "definition_admitted": false
+    },
+    {
+      "name": "ivy",
+      "kind": "stuff",
+      "group": "vegetation",
+      "synonyms": [
+        "ivy"
+      ],
+      "visual_definition": "climbing lobed-leaf ivy creeping on a wall",
+      "definition_admitted": false
+    },
+    {
+      "name": "vine",
+      "kind": "stuff",
+      "group": "vegetation",
+      "synonyms": [
+        "vine",
+        "creeping vine"
+      ],
+      "visual_definition": "twining woody or trailing plant vines",
+      "definition_admitted": false
+    },
+    {
+      "name": "fern",
+      "kind": "stuff",
+      "group": "vegetation",
+      "synonyms": [
+        "fern",
+        "frond fern"
+      ],
+      "visual_definition": "a flowerless green fern plant with feathered fronds",
+      "definition_admitted": false
+    },
+    {
+      "name": "flower",
+      "kind": "stuff",
+      "group": "vegetation",
+      "synonyms": [
+        "flower",
+        "flowers",
+        "blooming petals",
+        "floral blooms"
+      ],
+      "visual_definition": "colorful blooming flowers with petals",
+      "definition_admitted": false
+    },
+    {
+      "name": "crop",
+      "kind": "stuff",
+      "group": "vegetation",
+      "synonyms": [
+        "crop"
+      ],
+      "visual_definition": "cultivated rows of agricultural field crops",
+      "definition_admitted": false
+    },
+    {
+      "name": "forest",
+      "kind": "stuff",
+      "group": "vegetation",
+      "synonyms": [
+        "forest",
+        "dense forest trees"
+      ],
+      "visual_definition": "a dense woodland forest of many tall trees",
+      "definition_admitted": false
+    },
+    {
+      "name": "bamboo",
+      "kind": "stuff",
+      "group": "vegetation",
+      "synonyms": [
+        "bamboo",
+        "bamboo stalks",
+        "bamboo grove"
+      ],
+      "visual_definition": "tall jointed green bamboo stalks",
+      "definition_admitted": false
+    },
+    {
+      "name": "straw",
+      "kind": "stuff",
+      "group": "vegetation",
+      "synonyms": [
+        "straw",
+        "dry straw",
+        "wheat straw"
+      ],
+      "visual_definition": "dried yellow cereal stalks of straw",
+      "definition_admitted": false
+    },
+    {
+      "name": "hay",
+      "kind": "stuff",
+      "group": "vegetation",
+      "synonyms": [
+        "hay",
+        "hay bale",
+        "dried hay",
+        "fodder hay"
+      ],
+      "visual_definition": "mowed and dried farm fodder hay or hay bales",
+      "definition_admitted": false
+    },
+    {
+      "name": "ground",
+      "kind": "stuff",
+      "group": "terrain_and_earth",
+      "synonyms": [
+        "ground",
+        "bare ground",
+        "solid ground"
+      ],
+      "visual_definition": "the flat outdoor earth ground surface",
+      "definition_admitted": false
+    },
+    {
+      "name": "dirt",
+      "kind": "stuff",
+      "group": "terrain_and_earth",
+      "synonyms": [
+        "dirt",
+        "loose dirt",
+        "dusty dirt",
+        "dirt patch"
+      ],
+      "visual_definition": "unpaved loose brown dirt on the ground",
+      "definition_admitted": false
+    },
+    {
+      "name": "soil",
+      "kind": "stuff",
+      "group": "terrain_and_earth",
+      "synonyms": [
+        "soil",
+        "topsoil",
+        "garden soil",
+        "dark earth soil"
+      ],
+      "visual_definition": "dark fertile agricultural or garden soil",
+      "definition_admitted": true
+    },
+    {
+      "name": "mud",
+      "kind": "stuff",
+      "group": "terrain_and_earth",
+      "synonyms": [
+        "mud",
+        "wet mud",
+        "sludge mud"
+      ],
+      "visual_definition": "soft wet sticky brown mud",
+      "definition_admitted": true
+    },
+    {
+      "name": "sand",
+      "kind": "stuff",
+      "group": "terrain_and_earth",
+      "synonyms": [
+        "sand",
+        "fine sand",
+        "golden sand"
+      ],
+      "visual_definition": "granular loose beige or golden sand",
+      "definition_admitted": false
+    },
+    {
+      "name": "beach",
+      "kind": "stuff",
+      "group": "terrain_and_earth",
+      "synonyms": [
+        "beach",
+        "seaside beach"
+      ],
+      "visual_definition": "a coastal sandy or pebbled beach beside water",
+      "definition_admitted": true
+    },
+    {
+      "name": "dune",
+      "kind": "stuff",
+      "group": "terrain_and_earth",
+      "synonyms": [
+        "dune",
+        "windswept dune"
+      ],
+      "visual_definition": "a wind-sculpted ridge or hill of sand dunes",
+      "definition_admitted": false
+    },
+    {
+      "name": "gravel",
+      "kind": "stuff",
+      "group": "terrain_and_earth",
+      "synonyms": [
+        "gravel",
+        "crushed gravel",
+        "loose gravel"
+      ],
+      "visual_definition": "coarse crushed stone gravel covering a surface",
+      "definition_admitted": false
+    },
+    {
+      "name": "pebble",
+      "kind": "stuff",
+      "group": "terrain_and_earth",
+      "synonyms": [
+        "pebble",
+        "pebbles"
+      ],
+      "visual_definition": "small smooth water-worn rounded pebbles",
+      "definition_admitted": false
+    },
+    {
+      "name": "rock",
+      "kind": "stuff",
+      "group": "terrain_and_earth",
+      "synonyms": [
+        "rock",
+        "rocky outcrop",
+        "jagged rock"
+      ],
+      "visual_definition": "hard natural solid rock formation or outcrop",
+      "definition_admitted": false
+    },
+    {
+      "name": "stone",
+      "kind": "stuff",
+      "group": "terrain_and_earth",
+      "synonyms": [
+        "stone"
+      ],
+      "visual_definition": "natural or dressed building stone pieces",
+      "definition_admitted": false
+    },
+    {
+      "name": "boulder",
+      "kind": "stuff",
+      "group": "terrain_and_earth",
+      "synonyms": [
+        "boulder"
+      ],
+      "visual_definition": "a large heavy rounded detached rock boulder",
+      "definition_admitted": false
+    },
+    {
+      "name": "cliff",
+      "kind": "stuff",
+      "group": "terrain_and_earth",
+      "synonyms": [
+        "cliff"
+      ],
+      "visual_definition": "a steep vertical rock cliff face",
+      "definition_admitted": false
+    },
+    {
+      "name": "mountain",
+      "kind": "stuff",
+      "group": "terrain_and_earth",
+      "synonyms": [
+        "mountain",
+        "mountain peak",
+        "alpine mountain",
+        "mountain range"
+      ],
+      "visual_definition": "a high rugged mountain peak or range",
+      "definition_admitted": true
+    },
+    {
+      "name": "hill",
+      "kind": "stuff",
+      "group": "terrain_and_earth",
+      "synonyms": [
+        "hill",
+        "knoll hill"
+      ],
+      "visual_definition": "a rounded elevated hillside lower than a mountain",
+      "definition_admitted": false
+    },
+    {
+      "name": "valley",
+      "kind": "stuff",
+      "group": "terrain_and_earth",
+      "synonyms": [
+        "valley",
+        "dale valley",
+        "lowland valley"
+      ],
+      "visual_definition": "a low valley basin nestled between hills or mountains",
+      "definition_admitted": false
+    },
+    {
+      "name": "canyon",
+      "kind": "stuff",
+      "group": "terrain_and_earth",
+      "synonyms": [
+        "canyon"
+      ],
+      "visual_definition": "a deep narrow steep-walled rock canyon or gorge",
+      "definition_admitted": false
+    },
+    {
+      "name": "desert",
+      "kind": "stuff",
+      "group": "terrain_and_earth",
+      "synonyms": [
+        "desert",
+        "arid desert",
+        "barren desert landscape"
+      ],
+      "visual_definition": "a dry barren arid desert expanse",
+      "definition_admitted": true
+    },
+    {
+      "name": "snow",
+      "kind": "stuff",
+      "group": "terrain_and_earth",
+      "synonyms": [
+        "snow",
+        "white snow"
+      ],
+      "visual_definition": "white frozen crystalline snow covering the ground",
+      "definition_admitted": false
+    },
+    {
+      "name": "ice",
+      "kind": "stuff",
+      "group": "terrain_and_earth",
+      "synonyms": [
+        "ice",
+        "ice sheet",
+        "translucent ice"
+      ],
+      "visual_definition": "hard frozen clear or white ice",
+      "definition_admitted": false
+    },
+    {
+      "name": "glacier",
+      "kind": "stuff",
+      "group": "terrain_and_earth",
+      "synonyms": [
+        "glacier",
+        "ice glacier",
+        "alpine glacier"
+      ],
+      "visual_definition": "a massive slow-moving river of blue-white glacial ice",
+      "definition_admitted": false
+    },
+    {
+      "name": "water",
+      "kind": "stuff",
+      "group": "water",
+      "synonyms": [
+        "water",
+        "liquid water",
+        "water surface",
+        "rippling water"
+      ],
+      "visual_definition": "a body or surface of clear or rippling water",
+      "definition_admitted": true
+    },
+    {
+      "name": "ocean",
+      "kind": "stuff",
+      "group": "water",
+      "synonyms": [
+        "ocean"
+      ],
+      "visual_definition": "vast open saltwater ocean",
+      "definition_admitted": false
+    },
+    {
+      "name": "sea",
+      "kind": "stuff",
+      "group": "water",
+      "synonyms": [
+        "sea"
+      ],
+      "visual_definition": "a broad expanse of coastal saltwater sea",
+      "definition_admitted": false
+    },
+    {
+      "name": "wave",
+      "kind": "stuff",
+      "group": "water",
+      "synonyms": [
+        "wave",
+        "whitecap wave"
+      ],
+      "visual_definition": "cresting or foaming water waves",
+      "definition_admitted": false
+    },
+    {
+      "name": "river",
+      "kind": "stuff",
+      "group": "water",
+      "synonyms": [
+        "river"
+      ],
+      "visual_definition": "a natural wide flowing freshwater river",
+      "definition_admitted": false
+    },
+    {
+      "name": "stream",
+      "kind": "stuff",
+      "group": "water",
+      "synonyms": [
+        "stream"
+      ],
+      "visual_definition": "a narrow shallow flowing creek or brook stream",
+      "definition_admitted": false
+    },
+    {
+      "name": "lake",
+      "kind": "stuff",
+      "group": "water",
+      "synonyms": [
+        "lake",
+        "calm lake",
+        "freshwater lake",
+        "inland lake"
+      ],
+      "visual_definition": "a large inland body of calm freshwater lake",
+      "definition_admitted": true
+    },
+    {
+      "name": "pond",
+      "kind": "stuff",
+      "group": "water",
+      "synonyms": [
+        "pond",
+        "small pond",
+        "garden pond"
+      ],
+      "visual_definition": "a small still shallow pond of water",
+      "definition_admitted": true
+    },
+    {
+      "name": "puddle",
+      "kind": "stuff",
+      "group": "water",
+      "synonyms": [
+        "puddle",
+        "rain puddle",
+        "shallow water puddle"
+      ],
+      "visual_definition": "a small shallow rain puddle on the ground",
+      "definition_admitted": true
+    },
+    {
+      "name": "canal",
+      "kind": "stuff",
+      "group": "water",
+      "synonyms": [
+        "canal",
+        "waterway canal",
+        "man-made canal",
+        "urban canal"
+      ],
+      "visual_definition": "a straight stone-lined artificial waterway canal",
+      "definition_admitted": true
+    },
+    {
+      "name": "harbor",
+      "kind": "stuff",
+      "group": "water",
+      "synonyms": [
+        "harbor",
+        "marina harbor",
+        "boat harbor"
+      ],
+      "visual_definition": "a sheltered coastal harbor or marina with moored boats",
+      "definition_admitted": false
+    },
+    {
+      "name": "swimming pool",
+      "kind": "stuff",
+      "group": "water",
+      "synonyms": [
+        "swimming pool",
+        "backyard pool",
+        "lap pool"
+      ],
+      "visual_definition": "a blue-water artificial swimming pool",
+      "definition_admitted": false
+    },
+    {
+      "name": "waterfall",
+      "kind": "stuff",
+      "group": "water",
+      "synonyms": [
+        "waterfall",
+        "cataract waterfall",
+        "plunging waterfall"
+      ],
+      "visual_definition": "falling white water cascading down rocks",
+      "definition_admitted": false
+    },
+    {
+      "name": "road",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "road"
+      ],
+      "visual_definition": "a paved or unpaved vehicular roadway",
+      "definition_admitted": false
+    },
+    {
+      "name": "street",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "street",
+        "city street",
+        "urban street",
+        "town street"
+      ],
+      "visual_definition": "an urban street lined with buildings and sidewalks",
+      "definition_admitted": false
+    },
+    {
+      "name": "highway",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "highway",
+        "expressway",
+        "motorway",
+        "multilane highway"
+      ],
+      "visual_definition": "a wide multi-lane divided highway or freeway",
+      "definition_admitted": true
+    },
+    {
+      "name": "asphalt",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "asphalt",
+        "blacktop asphalt",
+        "tarred asphalt"
+      ],
+      "visual_definition": "dark gray or black paved asphalt tarmac surface",
+      "definition_admitted": false
+    },
+    {
+      "name": "pavement",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "pavement"
+      ],
+      "visual_definition": "hard paved outdoor ground surface",
+      "definition_admitted": false
+    },
+    {
+      "name": "sidewalk",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "sidewalk",
+        "curbside sidewalk"
+      ],
+      "visual_definition": "a raised paved pedestrian sidewalk beside a street",
+      "definition_admitted": true
+    },
+    {
+      "name": "crosswalk",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "crosswalk",
+        "pedestrian crossing"
+      ],
+      "visual_definition": "white painted pedestrian crosswalk stripes on a road",
+      "definition_admitted": false
+    },
+    {
+      "name": "curb",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "curb"
+      ],
+      "visual_definition": "the raised stone or concrete curb edging a street",
+      "definition_admitted": false
+    },
+    {
+      "name": "alley",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "alley",
+        "alleyway",
+        "narrow back alley"
+      ],
+      "visual_definition": "a narrow passage alleyway between buildings",
+      "definition_admitted": false
+    },
+    {
+      "name": "driveway",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "driveway",
+        "house driveway",
+        "garage driveway"
+      ],
+      "visual_definition": "a private paved driveway leading to a house or garage",
+      "definition_admitted": false
+    },
+    {
+      "name": "parking lot",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "parking lot",
+        "car park",
+        "marked parking spaces"
+      ],
+      "visual_definition": "an outdoor paved parking lot with lined vehicle bays",
+      "definition_admitted": true
+    },
+    {
+      "name": "plaza",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "plaza",
+        "public plaza"
+      ],
+      "visual_definition": "an open paved public city square or plaza",
+      "definition_admitted": true
+    },
+    {
+      "name": "courtyard",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "courtyard",
+        "enclosed courtyard"
+      ],
+      "visual_definition": "an open unroofed courtyard enclosed by walls or buildings",
+      "definition_admitted": true
+    },
+    {
+      "name": "path",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "path"
+      ],
+      "visual_definition": "a narrow walking path through a park or garden",
+      "definition_admitted": false
+    },
+    {
+      "name": "trail",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "trail",
+        "hiking trail"
+      ],
+      "visual_definition": "an unpaved natural hiking or woodland trail",
+      "definition_admitted": false
+    },
+    {
+      "name": "boardwalk",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "boardwalk",
+        "wooden boardwalk",
+        "promenade boardwalk"
+      ],
+      "visual_definition": "an elevated walkway made of wooden planks",
+      "definition_admitted": false
+    },
+    {
+      "name": "bridge",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "bridge",
+        "river bridge"
+      ],
+      "visual_definition": "a structure bridge spanning across water or a gorge",
+      "definition_admitted": false
+    },
+    {
+      "name": "overpass",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "overpass",
+        "highway overpass"
+      ],
+      "visual_definition": "an elevated concrete road overpass crossing another road",
+      "definition_admitted": false
+    },
+    {
+      "name": "tunnel",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "tunnel",
+        "underground tunnel",
+        "arched tunnel",
+        "road tunnel"
+      ],
+      "visual_definition": "an enclosed underground or mountain passage tunnel",
+      "definition_admitted": true
+    },
+    {
+      "name": "railroad",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "railroad",
+        "railway tracks"
+      ],
+      "visual_definition": "parallel steel railroad tracks on wooden or concrete ties",
+      "definition_admitted": false
+    },
+    {
+      "name": "platform",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "platform",
+        "station platform",
+        "raised platform"
+      ],
+      "visual_definition": "a raised railway station boarding platform",
+      "definition_admitted": false
+    },
+    {
+      "name": "runway",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "runway",
+        "airport runway"
+      ],
+      "visual_definition": "a wide marked airport runway strip for aircraft",
+      "definition_admitted": false
+    },
+    {
+      "name": "dock",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "dock",
+        "boat dock",
+        "floating dock"
+      ],
+      "visual_definition": "a low waterside boat landing dock",
+      "definition_admitted": true
+    },
+    {
+      "name": "pier",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "pier",
+        "coastal pier"
+      ],
+      "visual_definition": "a long raised pier extending out over water on pilings",
+      "definition_admitted": false
+    },
+    {
+      "name": "playing field",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "playing field"
+      ],
+      "visual_definition": "a marked grass or turf athletic playing field",
+      "definition_admitted": true
+    },
+    {
+      "name": "tennis court",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "tennis court",
+        "netted tennis court"
+      ],
+      "visual_definition": "a rectangular lined tennis court with center net",
+      "definition_admitted": true
+    },
+    {
+      "name": "stadium",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "stadium",
+        "sports stadium",
+        "tiered stadium"
+      ],
+      "visual_definition": "a large sports stadium or arena with tiered seating",
+      "definition_admitted": false
+    },
+    {
+      "name": "playground",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "playground",
+        "children playground",
+        "park play area"
+      ],
+      "visual_definition": "an outdoor children's playground with slides or swings",
+      "definition_admitted": false
+    },
+    {
+      "name": "patio",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "patio",
+        "outdoor patio",
+        "terrace patio"
+      ],
+      "visual_definition": "a paved outdoor dining or lounge patio",
+      "definition_admitted": true
+    },
+    {
+      "name": "yard",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds",
+      "synonyms": [
+        "yard",
+        "backyard",
+        "front yard"
+      ],
+      "visual_definition": "an enclosed residential yard around a house",
+      "definition_admitted": true
+    },
+    {
+      "name": "building",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "building",
+        "commercial building",
+        "urban building",
+        "multi-story building"
+      ],
+      "visual_definition": "a permanent multi-story architectural building",
+      "definition_admitted": true
+    },
+    {
+      "name": "house",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "house",
+        "residential house",
+        "suburban house"
+      ],
+      "visual_definition": "a residential family house with roof and windows",
+      "definition_admitted": false
+    },
+    {
+      "name": "skyscraper",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "skyscraper"
+      ],
+      "visual_definition": "a very tall modern urban high-rise skyscraper",
+      "definition_admitted": true
+    },
+    {
+      "name": "tower",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "tower",
+        "water tower"
+      ],
+      "visual_definition": "a tall narrow freestanding tower structure",
+      "definition_admitted": true
+    },
+    {
+      "name": "barn",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "barn",
+        "farm barn",
+        "livestock barn"
+      ],
+      "visual_definition": "a large rural wooden agricultural barn",
+      "definition_admitted": true
+    },
+    {
+      "name": "shed",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "shed",
+        "garden shed",
+        "tool shed"
+      ],
+      "visual_definition": "a small simple backyard storage or tool shed",
+      "definition_admitted": false
+    },
+    {
+      "name": "cabin",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "cabin",
+        "log cabin",
+        "rustic cabin"
+      ],
+      "visual_definition": "a small rustic wooden log cabin",
+      "definition_admitted": false
+    },
+    {
+      "name": "castle",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "castle",
+        "medieval castle"
+      ],
+      "visual_definition": "a fortified stone castle with towers and battlements",
+      "definition_admitted": false
+    },
+    {
+      "name": "church",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "church",
+        "cathedral",
+        "chapel",
+        "steepled church"
+      ],
+      "visual_definition": "a Christian church or cathedral building with steeple",
+      "definition_admitted": false
+    },
+    {
+      "name": "temple",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "temple",
+        "pagoda temple",
+        "ancient shrine temple"
+      ],
+      "visual_definition": "an ornate religious shrine or temple structure",
+      "definition_admitted": true
+    },
+    {
+      "name": "tent",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "tent",
+        "camping tent",
+        "canvas tent",
+        "pitched tent"
+      ],
+      "visual_definition": "a portable fabric or canvas pitched tent",
+      "definition_admitted": true
+    },
+    {
+      "name": "canopy",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "canopy"
+      ],
+      "visual_definition": "an overhead supported fabric canopy cover",
+      "definition_admitted": false
+    },
+    {
+      "name": "awning",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "awning",
+        "storefront awning",
+        "window sunshade awning"
+      ],
+      "visual_definition": "a sloped fabric or metal awning projecting above a storefront window",
+      "definition_admitted": false
+    },
+    {
+      "name": "roof",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "roof",
+        "rooftop",
+        "shingled roof",
+        "tiled roof"
+      ],
+      "visual_definition": "the top exterior shingled or tiled roof of a building",
+      "definition_admitted": true
+    },
+    {
+      "name": "chimney",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "chimney",
+        "rooftop chimney",
+        "brick smokestack chimney"
+      ],
+      "visual_definition": "a vertical brick or stone chimney stack on a roof",
+      "definition_admitted": false
+    },
+    {
+      "name": "facade",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "facade"
+      ],
+      "visual_definition": "the exterior front wall facade of a building with windows",
+      "definition_admitted": false
+    },
+    {
+      "name": "balcony",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "balcony",
+        "upper balcony",
+        "railed apartment balcony"
+      ],
+      "visual_definition": "an elevated railed platform balcony projecting from an upper wall",
+      "definition_admitted": false
+    },
+    {
+      "name": "porch",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "porch",
+        "front porch",
+        "veranda porch"
+      ],
+      "visual_definition": "a covered ground-level entrance porch at the front of a house",
+      "definition_admitted": false
+    },
+    {
+      "name": "arch",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "arch",
+        "archway",
+        "vaulted arch"
+      ],
+      "visual_definition": "a curved structural stone or brick archway",
+      "definition_admitted": false
+    },
+    {
+      "name": "pillar",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "pillar"
+      ],
+      "visual_definition": "a vertical load-bearing stone or concrete support pillar",
+      "definition_admitted": false
+    },
+    {
+      "name": "column",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "column"
+      ],
+      "visual_definition": "a round classical architectural column with capital",
+      "definition_admitted": false
+    },
+    {
+      "name": "fence",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "fence",
+        "wooden fence",
+        "chain-link fence",
+        "picket fence"
+      ],
+      "visual_definition": "an outdoor barrier fence of wood pickets or wire mesh",
+      "definition_admitted": false
+    },
+    {
+      "name": "railing",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "railing",
+        "handrail",
+        "balustrade railing"
+      ],
+      "visual_definition": "a metal or wooden safety handrail or balustrade",
+      "definition_admitted": true
+    },
+    {
+      "name": "guardrail",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "guardrail",
+        "highway guardrail"
+      ],
+      "visual_definition": "a roadside steel crash barrier guardrail",
+      "definition_admitted": true
+    },
+    {
+      "name": "gate",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "gate",
+        "entrance gate",
+        "iron gate",
+        "garden gate"
+      ],
+      "visual_definition": "a hinged outdoor iron or wooden entrance gate",
+      "definition_admitted": false
+    },
+    {
+      "name": "scaffolding",
+      "kind": "stuff",
+      "group": "buildings_and_structures",
+      "synonyms": [
+        "scaffolding",
+        "construction scaffolding"
+      ],
+      "visual_definition": "temporary tubular metal construction scaffolding on a building",
+      "definition_admitted": false
+    },
+    {
+      "name": "wall",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "wall",
+        "interior wall",
+        "room wall"
+      ],
+      "visual_definition": "a flat vertical room or exterior wall surface",
+      "definition_admitted": true
+    },
+    {
+      "name": "ceiling",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "ceiling",
+        "room ceiling",
+        "overhead interior ceiling"
+      ],
+      "visual_definition": "the overhead interior ceiling surface of a room",
+      "definition_admitted": true
+    },
+    {
+      "name": "floor",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "floor",
+        "indoor floor",
+        "room flooring",
+        "floor surface"
+      ],
+      "visual_definition": "the flat lower walking floor surface inside a room",
+      "definition_admitted": false
+    },
+    {
+      "name": "wood",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "wood",
+        "wooden planks",
+        "timber wood"
+      ],
+      "visual_definition": "natural grained timber or wooden board material",
+      "definition_admitted": true
+    },
+    {
+      "name": "carpet",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "carpet",
+        "wall-to-wall carpet",
+        "plush carpeting"
+      ],
+      "visual_definition": "soft wall-to-wall woven floor carpet",
+      "definition_admitted": true
+    },
+    {
+      "name": "rug",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "rug",
+        "woven throw rug"
+      ],
+      "visual_definition": "a bordered decorative woven area rug on a floor",
+      "definition_admitted": false
+    },
+    {
+      "name": "mat",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "mat"
+      ],
+      "visual_definition": "a small flat protective doormat or floor mat",
+      "definition_admitted": false
+    },
+    {
+      "name": "tile",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "tile",
+        "ceramic tile",
+        "tiled surface"
+      ],
+      "visual_definition": "square glazed ceramic or porcelain tiles with grout lines",
+      "definition_admitted": false
+    },
+    {
+      "name": "marble",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "marble",
+        "veined marble",
+        "polished marble stone"
+      ],
+      "visual_definition": "smooth polished marble stone with natural veins",
+      "definition_admitted": false
+    },
+    {
+      "name": "concrete",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "concrete",
+        "cement concrete"
+      ],
+      "visual_definition": "rough or smooth gray poured cement concrete",
+      "definition_admitted": false
+    },
+    {
+      "name": "brick",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "brick"
+      ],
+      "visual_definition": "rectangular clay bricks laid with mortar",
+      "definition_admitted": false
+    },
+    {
+      "name": "metal",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "metal",
+        "steel metal"
+      ],
+      "visual_definition": "shiny or brushed solid metallic steel or aluminum surface",
+      "definition_admitted": false
+    },
+    {
+      "name": "glass",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "glass",
+        "transparent glass",
+        "sheet glass"
+      ],
+      "visual_definition": "clear transparent or reflective pane glass material",
+      "definition_admitted": true
+    },
+    {
+      "name": "plastic",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "plastic",
+        "molded plastic",
+        "synthetic plastic surface"
+      ],
+      "visual_definition": "smooth colorful molded synthetic plastic material",
+      "definition_admitted": false
+    },
+    {
+      "name": "cardboard",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "cardboard",
+        "corrugated cardboard"
+      ],
+      "visual_definition": "stiff brown corrugated cardboard material",
+      "definition_admitted": true
+    },
+    {
+      "name": "paper",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "paper",
+        "sheet of paper",
+        "white paper",
+        "printed paper sheets"
+      ],
+      "visual_definition": "thin flat sheets of white or printed paper",
+      "definition_admitted": true
+    },
+    {
+      "name": "fabric",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "fabric",
+        "upholstery fabric"
+      ],
+      "visual_definition": "woven or knitted textile fabric material",
+      "definition_admitted": false
+    },
+    {
+      "name": "cloth",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "cloth"
+      ],
+      "visual_definition": "soft draped woven cotton or linen cloth",
+      "definition_admitted": false
+    },
+    {
+      "name": "curtain",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "curtain",
+        "window curtain"
+      ],
+      "visual_definition": "hanging fabric window curtains or drapes",
+      "definition_admitted": true
+    },
+    {
+      "name": "window",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "window",
+        "window frame"
+      ],
+      "visual_definition": "a framed glass window opening in a wall",
+      "definition_admitted": false
+    },
+    {
+      "name": "door",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "door",
+        "wooden door",
+        "room doorway",
+        "hinged entrance door"
+      ],
+      "visual_definition": "a hinged vertical entrance or room door with handle",
+      "definition_admitted": false
+    },
+    {
+      "name": "stairs",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "stairs",
+        "staircase",
+        "steps",
+        "flight of stairs",
+        "stairway"
+      ],
+      "visual_definition": "a stepped flight of indoor or outdoor stairs",
+      "definition_admitted": true
+    },
+    {
+      "name": "counter",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials",
+      "synonyms": [
+        "counter",
+        "bar counter"
+      ],
+      "visual_definition": "a flat waist-high kitchen countertop or service counter",
+      "definition_admitted": false
+    }
+  ]
+}

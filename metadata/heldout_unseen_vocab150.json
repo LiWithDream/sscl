@@ -1,0 +1,1068 @@
+{
+  "name": "heldout_unseen_vocab150",
+  "version": "1.0.0",
+  "description": "150 held-out open-vocabulary nouns disjoint from the 380-concept open visual lexicon, used solely as a read-only contrast retention monitor.",
+  "num_concepts": 150,
+  "prompt_templates": [
+    "a photo of {}",
+    "a photo of {} in the scene",
+    "a close-up photo of {}"
+  ],
+  "max_lexicon_cosine_ceiling": 0.8386,
+  "source_breakdown": {
+    "pc459_or_both": 60,
+    "lvis_v1_unseen_only": 90
+  },
+  "concepts": [
+    {
+      "name": "accordion",
+      "raw_label": "accordion",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8156,
+      "max_lexicon_cos_vitl": 0.7635
+    },
+    {
+      "name": "air conditioner",
+      "raw_label": "airconditioner",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8093,
+      "max_lexicon_cos_vitl": 0.8262
+    },
+    {
+      "name": "antenna",
+      "raw_label": "antenna",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8065,
+      "max_lexicon_cos_vitl": 0.8135
+    },
+    {
+      "name": "armored tank",
+      "raw_label": "tank",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8165,
+      "max_lexicon_cos_vitl": 0.7873
+    },
+    {
+      "name": "artillery",
+      "raw_label": "artillery",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8176,
+      "max_lexicon_cos_vitl": 0.7945
+    },
+    {
+      "name": "ashtray",
+      "raw_label": "ashtray",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8313,
+      "max_lexicon_cos_vitl": 0.8085
+    },
+    {
+      "name": "bagpipe",
+      "raw_label": "bagpipe",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7437,
+      "max_lexicon_cos_vitl": 0.7438
+    },
+    {
+      "name": "bamboo weaving",
+      "raw_label": "bambooweaving",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8347,
+      "max_lexicon_cos_vitl": 0.8272
+    },
+    {
+      "name": "basketball backboard",
+      "raw_label": "basketballbackboard",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8261,
+      "max_lexicon_cos_vitl": 0.781
+    },
+    {
+      "name": "bass horn",
+      "raw_label": "bass_horn",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7822,
+      "max_lexicon_cos_vitl": 0.7555
+    },
+    {
+      "name": "bedpan",
+      "raw_label": "bedpan",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7771,
+      "max_lexicon_cos_vitl": 0.7545
+    },
+    {
+      "name": "binoculars",
+      "raw_label": "binoculars",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.7651,
+      "max_lexicon_cos_vitl": 0.7528
+    },
+    {
+      "name": "bird nest",
+      "raw_label": "birdnest",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8386,
+      "max_lexicon_cos_vitl": 0.7835
+    },
+    {
+      "name": "birdfeeder",
+      "raw_label": "birdfeeder",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8059,
+      "max_lexicon_cos_vitl": 0.7857
+    },
+    {
+      "name": "blackboard",
+      "raw_label": "blackboard",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.7459,
+      "max_lexicon_cos_vitl": 0.7156
+    },
+    {
+      "name": "bolo tie",
+      "raw_label": "bolo_tie",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7017,
+      "max_lexicon_cos_vitl": 0.7464
+    },
+    {
+      "name": "bottle opener",
+      "raw_label": "bottleopener",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8253,
+      "max_lexicon_cos_vitl": 0.8133
+    },
+    {
+      "name": "bubble gum",
+      "raw_label": "bubble_gum",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7842,
+      "max_lexicon_cos_vitl": 0.7459
+    },
+    {
+      "name": "bulletproof vest",
+      "raw_label": "bulletproof_vest",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7475,
+      "max_lexicon_cos_vitl": 0.7183
+    },
+    {
+      "name": "burrito",
+      "raw_label": "burrito",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7728,
+      "max_lexicon_cos_vitl": 0.8176
+    },
+    {
+      "name": "cage",
+      "raw_label": "cage",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.809,
+      "max_lexicon_cos_vitl": 0.8054
+    },
+    {
+      "name": "calculator",
+      "raw_label": "calculator",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.7953,
+      "max_lexicon_cos_vitl": 0.7903
+    },
+    {
+      "name": "calendar",
+      "raw_label": "calendar",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8379,
+      "max_lexicon_cos_vitl": 0.8205
+    },
+    {
+      "name": "car battery",
+      "raw_label": "car_battery",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7701,
+      "max_lexicon_cos_vitl": 0.8012
+    },
+    {
+      "name": "carnation",
+      "raw_label": "carnation",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7954,
+      "max_lexicon_cos_vitl": 0.7974
+    },
+    {
+      "name": "cash register",
+      "raw_label": "cashregister",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.7883,
+      "max_lexicon_cos_vitl": 0.803
+    },
+    {
+      "name": "cassette",
+      "raw_label": "cassette",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.8054,
+      "max_lexicon_cos_vitl": 0.7877
+    },
+    {
+      "name": "cello",
+      "raw_label": "cello",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8134,
+      "max_lexicon_cos_vitl": 0.8123
+    },
+    {
+      "name": "checkbook",
+      "raw_label": "checkbook",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7961,
+      "max_lexicon_cos_vitl": 0.7456
+    },
+    {
+      "name": "chessboard",
+      "raw_label": "chessboard",
+      "source": "pc459+lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.8115,
+      "max_lexicon_cos_vitl": 0.8001
+    },
+    {
+      "name": "chocolate milk",
+      "raw_label": "chocolate_milk",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7686,
+      "max_lexicon_cos_vitl": 0.7537
+    },
+    {
+      "name": "chocolate mousse",
+      "raw_label": "chocolate_mousse",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7683,
+      "max_lexicon_cos_vitl": 0.7647
+    },
+    {
+      "name": "clarinet",
+      "raw_label": "clarinet",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7938,
+      "max_lexicon_cos_vitl": 0.7582
+    },
+    {
+      "name": "clippers",
+      "raw_label": "clippers",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8098,
+      "max_lexicon_cos_vitl": 0.7548
+    },
+    {
+      "name": "cockroach",
+      "raw_label": "cockroach",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.8024,
+      "max_lexicon_cos_vitl": 0.7644
+    },
+    {
+      "name": "combination lock",
+      "raw_label": "combination_lock",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7477,
+      "max_lexicon_cos_vitl": 0.7264
+    },
+    {
+      "name": "compass",
+      "raw_label": "compass",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.8013,
+      "max_lexicon_cos_vitl": 0.8168
+    },
+    {
+      "name": "cork",
+      "raw_label": "cork",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8034,
+      "max_lexicon_cos_vitl": 0.7796
+    },
+    {
+      "name": "corkboard",
+      "raw_label": "corkboard",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7977,
+      "max_lexicon_cos_vitl": 0.7819
+    },
+    {
+      "name": "corkscrew",
+      "raw_label": "corkscrew",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.7643,
+      "max_lexicon_cos_vitl": 0.7479
+    },
+    {
+      "name": "cornbread",
+      "raw_label": "cornbread",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.798,
+      "max_lexicon_cos_vitl": 0.7808
+    },
+    {
+      "name": "cornmeal",
+      "raw_label": "cornmeal",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7781,
+      "max_lexicon_cos_vitl": 0.75
+    },
+    {
+      "name": "crape",
+      "raw_label": "crape",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7918,
+      "max_lexicon_cos_vitl": 0.8321
+    },
+    {
+      "name": "crowbar",
+      "raw_label": "crowbar",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7614,
+      "max_lexicon_cos_vitl": 0.72
+    },
+    {
+      "name": "crutch",
+      "raw_label": "crutch",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8194,
+      "max_lexicon_cos_vitl": 0.7934
+    },
+    {
+      "name": "curling iron",
+      "raw_label": "curling_iron",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7406,
+      "max_lexicon_cos_vitl": 0.79
+    },
+    {
+      "name": "cymbal",
+      "raw_label": "cymbal",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7736,
+      "max_lexicon_cos_vitl": 0.806
+    },
+    {
+      "name": "dalmatian",
+      "raw_label": "dalmatian",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7847,
+      "max_lexicon_cos_vitl": 0.7285
+    },
+    {
+      "name": "detergent",
+      "raw_label": "detergent",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.8026,
+      "max_lexicon_cos_vitl": 0.8256
+    },
+    {
+      "name": "dishwasher",
+      "raw_label": "dishwasher",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.7854,
+      "max_lexicon_cos_vitl": 0.8261
+    },
+    {
+      "name": "dishwasher detergent",
+      "raw_label": "dishwasher_detergent",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7628,
+      "max_lexicon_cos_vitl": 0.743
+    },
+    {
+      "name": "diving board",
+      "raw_label": "diving_board",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7935,
+      "max_lexicon_cos_vitl": 0.834
+    },
+    {
+      "name": "drumstick",
+      "raw_label": "drumstick",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.8043,
+      "max_lexicon_cos_vitl": 0.7693
+    },
+    {
+      "name": "dumbbell",
+      "raw_label": "dumbbell",
+      "source": "pc459+lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7809,
+      "max_lexicon_cos_vitl": 0.8193
+    },
+    {
+      "name": "dustpan",
+      "raw_label": "dustpan",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.8012,
+      "max_lexicon_cos_vitl": 0.8396
+    },
+    {
+      "name": "earrings",
+      "raw_label": "earrings",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8188,
+      "max_lexicon_cos_vitl": 0.8211
+    },
+    {
+      "name": "eclair",
+      "raw_label": "eclair",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.792,
+      "max_lexicon_cos_vitl": 0.8022
+    },
+    {
+      "name": "egg roll",
+      "raw_label": "egg_roll",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7378,
+      "max_lexicon_cos_vitl": 0.7732
+    },
+    {
+      "name": "elevator car",
+      "raw_label": "elevator_car",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7988,
+      "max_lexicon_cos_vitl": 0.8008
+    },
+    {
+      "name": "escargot",
+      "raw_label": "escargot",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.718,
+      "max_lexicon_cos_vitl": 0.7293
+    },
+    {
+      "name": "eyepatch",
+      "raw_label": "eyepatch",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7702,
+      "max_lexicon_cos_vitl": 0.7763
+    },
+    {
+      "name": "ferris wheel",
+      "raw_label": "ferriswheel",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.7549,
+      "max_lexicon_cos_vitl": 0.7395
+    },
+    {
+      "name": "fire extinguisher",
+      "raw_label": "fireextinguisher",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.7769,
+      "max_lexicon_cos_vitl": 0.8176
+    },
+    {
+      "name": "first-aid kit",
+      "raw_label": "first-aid_kit",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7661,
+      "max_lexicon_cos_vitl": 0.6822
+    },
+    {
+      "name": "fishing pole",
+      "raw_label": "fishingpole",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.811,
+      "max_lexicon_cos_vitl": 0.821
+    },
+    {
+      "name": "funnel",
+      "raw_label": "funnel",
+      "source": "pc459+lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.8081,
+      "max_lexicon_cos_vitl": 0.7924
+    },
+    {
+      "name": "futon",
+      "raw_label": "futon",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.8029,
+      "max_lexicon_cos_vitl": 0.8183
+    },
+    {
+      "name": "game controller",
+      "raw_label": "gamecontroller",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8203,
+      "max_lexicon_cos_vitl": 0.8089
+    },
+    {
+      "name": "gargoyle",
+      "raw_label": "gargoyle",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7436,
+      "max_lexicon_cos_vitl": 0.7603
+    },
+    {
+      "name": "gasmask",
+      "raw_label": "gasmask",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7869,
+      "max_lexicon_cos_vitl": 0.7572
+    },
+    {
+      "name": "generator",
+      "raw_label": "generator",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7885,
+      "max_lexicon_cos_vitl": 0.7987
+    },
+    {
+      "name": "go-kart",
+      "raw_label": "kart",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8047,
+      "max_lexicon_cos_vitl": 0.7886
+    },
+    {
+      "name": "gourd",
+      "raw_label": "gourd",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7782,
+      "max_lexicon_cos_vitl": 0.7739
+    },
+    {
+      "name": "griddle",
+      "raw_label": "griddle",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7724,
+      "max_lexicon_cos_vitl": 0.803
+    },
+    {
+      "name": "grits",
+      "raw_label": "grits",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7924,
+      "max_lexicon_cos_vitl": 0.7739
+    },
+    {
+      "name": "halter top",
+      "raw_label": "halter_top",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7784,
+      "max_lexicon_cos_vitl": 0.7214
+    },
+    {
+      "name": "hanger",
+      "raw_label": "hanger",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8275,
+      "max_lexicon_cos_vitl": 0.7972
+    },
+    {
+      "name": "hookah",
+      "raw_label": "hookah",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7237,
+      "max_lexicon_cos_vitl": 0.7676
+    },
+    {
+      "name": "hourglass",
+      "raw_label": "hourglass",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.8007,
+      "max_lexicon_cos_vitl": 0.7305
+    },
+    {
+      "name": "hummus",
+      "raw_label": "hummus",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7184,
+      "max_lexicon_cos_vitl": 0.7468
+    },
+    {
+      "name": "inhaler",
+      "raw_label": "inhaler",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7491,
+      "max_lexicon_cos_vitl": 0.7625
+    },
+    {
+      "name": "ironing board",
+      "raw_label": "ironingboard",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.7736,
+      "max_lexicon_cos_vitl": 0.7761
+    },
+    {
+      "name": "joystick",
+      "raw_label": "joystick",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7889,
+      "max_lexicon_cos_vitl": 0.7884
+    },
+    {
+      "name": "knitting needle",
+      "raw_label": "knitting_needle",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7958,
+      "max_lexicon_cos_vitl": 0.7697
+    },
+    {
+      "name": "ladle",
+      "raw_label": "ladle",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8264,
+      "max_lexicon_cos_vitl": 0.8207
+    },
+    {
+      "name": "lasagna",
+      "raw_label": "lasagna",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.806,
+      "max_lexicon_cos_vitl": 0.8015
+    },
+    {
+      "name": "legume",
+      "raw_label": "legume",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7804,
+      "max_lexicon_cos_vitl": 0.7851
+    },
+    {
+      "name": "lemonade",
+      "raw_label": "lemonade",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7829,
+      "max_lexicon_cos_vitl": 0.7656
+    },
+    {
+      "name": "lifebuoy",
+      "raw_label": "lifebuoy",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.6859,
+      "max_lexicon_cos_vitl": 0.6041
+    },
+    {
+      "name": "lightning rod",
+      "raw_label": "lightning_rod",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7775,
+      "max_lexicon_cos_vitl": 0.7679
+    },
+    {
+      "name": "manatee",
+      "raw_label": "manatee",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7997,
+      "max_lexicon_cos_vitl": 0.7878
+    },
+    {
+      "name": "microscope",
+      "raw_label": "microscope",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.8051,
+      "max_lexicon_cos_vitl": 0.8134
+    },
+    {
+      "name": "mint candy",
+      "raw_label": "mint_candy",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7693,
+      "max_lexicon_cos_vitl": 0.7384
+    },
+    {
+      "name": "missile",
+      "raw_label": "missile",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8092,
+      "max_lexicon_cos_vitl": 0.817
+    },
+    {
+      "name": "mousepad",
+      "raw_label": "mousepad",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.7868,
+      "max_lexicon_cos_vitl": 0.7804
+    },
+    {
+      "name": "nutcracker",
+      "raw_label": "nutcracker",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.6967,
+      "max_lexicon_cos_vitl": 0.7239
+    },
+    {
+      "name": "oar",
+      "raw_label": "oar",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.7581,
+      "max_lexicon_cos_vitl": 0.757
+    },
+    {
+      "name": "omelet",
+      "raw_label": "omelet",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7737,
+      "max_lexicon_cos_vitl": 0.7849
+    },
+    {
+      "name": "padlock",
+      "raw_label": "lock",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.7874,
+      "max_lexicon_cos_vitl": 0.7482
+    },
+    {
+      "name": "pantyhose",
+      "raw_label": "pantyhose",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7656,
+      "max_lexicon_cos_vitl": 0.7714
+    },
+    {
+      "name": "papaya",
+      "raw_label": "papaya",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.8057,
+      "max_lexicon_cos_vitl": 0.7774
+    },
+    {
+      "name": "paperweight",
+      "raw_label": "paperweight",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.8015,
+      "max_lexicon_cos_vitl": 0.7854
+    },
+    {
+      "name": "parachute",
+      "raw_label": "parachute",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8214,
+      "max_lexicon_cos_vitl": 0.8009
+    },
+    {
+      "name": "pegboard",
+      "raw_label": "pegboard",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7235,
+      "max_lexicon_cos_vitl": 0.6677
+    },
+    {
+      "name": "pencil sharpener",
+      "raw_label": "pencil_sharpener",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.6967,
+      "max_lexicon_cos_vitl": 0.6942
+    },
+    {
+      "name": "pendulum",
+      "raw_label": "pendulum",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.765,
+      "max_lexicon_cos_vitl": 0.7283
+    },
+    {
+      "name": "poker chip",
+      "raw_label": "poker_chip",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7625,
+      "max_lexicon_cos_vitl": 0.7471
+    },
+    {
+      "name": "poncho",
+      "raw_label": "poncho",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.8039,
+      "max_lexicon_cos_vitl": 0.7929
+    },
+    {
+      "name": "pool table",
+      "raw_label": "pool_table",
+      "source": "pc459+lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7923,
+      "max_lexicon_cos_vitl": 0.8018
+    },
+    {
+      "name": "quesadilla",
+      "raw_label": "quesadilla",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7901,
+      "max_lexicon_cos_vitl": 0.7856
+    },
+    {
+      "name": "quiche",
+      "raw_label": "quiche",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7744,
+      "max_lexicon_cos_vitl": 0.7688
+    },
+    {
+      "name": "rake",
+      "raw_label": "rake",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8344,
+      "max_lexicon_cos_vitl": 0.8103
+    },
+    {
+      "name": "rocking horse",
+      "raw_label": "rockinghorse",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.822,
+      "max_lexicon_cos_vitl": 0.8109
+    },
+    {
+      "name": "rollerblade",
+      "raw_label": "Rollerblade",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.8027,
+      "max_lexicon_cos_vitl": 0.8046
+    },
+    {
+      "name": "root beer",
+      "raw_label": "root_beer",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7529,
+      "max_lexicon_cos_vitl": 0.7459
+    },
+    {
+      "name": "rubber tire",
+      "raw_label": "tire",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.7847,
+      "max_lexicon_cos_vitl": 0.7726
+    },
+    {
+      "name": "ruler",
+      "raw_label": "ruler",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8136,
+      "max_lexicon_cos_vitl": 0.7793
+    },
+    {
+      "name": "safety pin",
+      "raw_label": "safety_pin",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7747,
+      "max_lexicon_cos_vitl": 0.7072
+    },
+    {
+      "name": "sawhorse",
+      "raw_label": "sawhorse",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7799,
+      "max_lexicon_cos_vitl": 0.716
+    },
+    {
+      "name": "scarecrow",
+      "raw_label": "scarecrow",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7692,
+      "max_lexicon_cos_vitl": 0.7655
+    },
+    {
+      "name": "scythe",
+      "raw_label": "scythe",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.7777,
+      "max_lexicon_cos_vitl": 0.7471
+    },
+    {
+      "name": "sewing machine",
+      "raw_label": "sewingmachine",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.7438,
+      "max_lexicon_cos_vitl": 0.7785
+    },
+    {
+      "name": "sharpener",
+      "raw_label": "sharpener",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7459,
+      "max_lexicon_cos_vitl": 0.7714
+    },
+    {
+      "name": "shower cap",
+      "raw_label": "shower_cap",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7989,
+      "max_lexicon_cos_vitl": 0.8012
+    },
+    {
+      "name": "sled",
+      "raw_label": "sled",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.7967,
+      "max_lexicon_cos_vitl": 0.8035
+    },
+    {
+      "name": "soya milk",
+      "raw_label": "soya_milk",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.77,
+      "max_lexicon_cos_vitl": 0.7253
+    },
+    {
+      "name": "spatula",
+      "raw_label": "spatula",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8318,
+      "max_lexicon_cos_vitl": 0.8218
+    },
+    {
+      "name": "speed bump",
+      "raw_label": "speedbump",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.7819,
+      "max_lexicon_cos_vitl": 0.7563
+    },
+    {
+      "name": "stapler",
+      "raw_label": "stapler",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.7616,
+      "max_lexicon_cos_vitl": 0.7367
+    },
+    {
+      "name": "stirrer",
+      "raw_label": "stirrer",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.8031,
+      "max_lexicon_cos_vitl": 0.7934
+    },
+    {
+      "name": "stretcher",
+      "raw_label": "stretcher",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.794,
+      "max_lexicon_cos_vitl": 0.785
+    },
+    {
+      "name": "string cheese",
+      "raw_label": "string_cheese",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7266,
+      "max_lexicon_cos_vitl": 0.7047
+    },
+    {
+      "name": "tabasco sauce",
+      "raw_label": "Tabasco_sauce",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7122,
+      "max_lexicon_cos_vitl": 0.6481
+    },
+    {
+      "name": "table-tennis table",
+      "raw_label": "table-tennis_table",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7962,
+      "max_lexicon_cos_vitl": 0.7674
+    },
+    {
+      "name": "tachometer",
+      "raw_label": "tachometer",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7975,
+      "max_lexicon_cos_vitl": 0.7565
+    },
+    {
+      "name": "tambourine",
+      "raw_label": "tambourine",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7428,
+      "max_lexicon_cos_vitl": 0.7328
+    },
+    {
+      "name": "tequila",
+      "raw_label": "tequila",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.793,
+      "max_lexicon_cos_vitl": 0.7998
+    },
+    {
+      "name": "thimble",
+      "raw_label": "thimble",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.8009,
+      "max_lexicon_cos_vitl": 0.8022
+    },
+    {
+      "name": "tobacco pipe",
+      "raw_label": "tobacco_pipe",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7732,
+      "max_lexicon_cos_vitl": 0.7346
+    },
+    {
+      "name": "trampoline",
+      "raw_label": "trampoline",
+      "source": "pc459+lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7597,
+      "max_lexicon_cos_vitl": 0.7533
+    },
+    {
+      "name": "tweezers",
+      "raw_label": "tweezers",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8026,
+      "max_lexicon_cos_vitl": 0.7772
+    },
+    {
+      "name": "typewriter",
+      "raw_label": "typewriter",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8296,
+      "max_lexicon_cos_vitl": 0.8368
+    },
+    {
+      "name": "unicycle",
+      "raw_label": "unicycle",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7591,
+      "max_lexicon_cos_vitl": 0.7484
+    },
+    {
+      "name": "vending machine",
+      "raw_label": "vendingmachine",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.7869,
+      "max_lexicon_cos_vitl": 0.8175
+    },
+    {
+      "name": "waffle iron",
+      "raw_label": "waffle_iron",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7103,
+      "max_lexicon_cos_vitl": 0.7447
+    },
+    {
+      "name": "walrus",
+      "raw_label": "walrus",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7896,
+      "max_lexicon_cos_vitl": 0.8319
+    },
+    {
+      "name": "water heater",
+      "raw_label": "water_heater",
+      "source": "lvis_v1_unseen",
+      "max_lexicon_cos_vitb": 0.7867,
+      "max_lexicon_cos_vitl": 0.7861
+    },
+    {
+      "name": "watermelon",
+      "raw_label": "watermelon",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.7962,
+      "max_lexicon_cos_vitl": 0.7839
+    },
+    {
+      "name": "weighing scale",
+      "raw_label": "scale",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.7649,
+      "max_lexicon_cos_vitl": 0.717
+    },
+    {
+      "name": "wheel",
+      "raw_label": "wheel",
+      "source": "pc459",
+      "max_lexicon_cos_vitb": 0.8246,
+      "max_lexicon_cos_vitl": 0.8347
+    }
+  ]
+}

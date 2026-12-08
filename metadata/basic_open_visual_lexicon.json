@@ -1,0 +1,1914 @@
+{
+  "name": "basic_open_visual_lexicon_380",
+  "description": "Strict 380-word (240 Thing + 140 Stuff) Rosch Basic-Level English visual noun lexicon without subordinate modifiers, dataset-specific compound strings, or long-tail rare words.",
+  "num_concepts": 380,
+  "num_thing": 240,
+  "num_stuff": 140,
+  "prompt_templates": [
+    "a photo of {}",
+    "a photo of {} in the scene",
+    "a close-up photo of {}"
+  ],
+  "concepts": [
+    {
+      "name": "person",
+      "kind": "thing",
+      "group": "people"
+    },
+    {
+      "name": "child",
+      "kind": "thing",
+      "group": "people"
+    },
+    {
+      "name": "baby",
+      "kind": "thing",
+      "group": "people"
+    },
+    {
+      "name": "rider",
+      "kind": "thing",
+      "group": "people"
+    },
+    {
+      "name": "crowd",
+      "kind": "thing",
+      "group": "people"
+    },
+    {
+      "name": "dog",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "cat",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "horse",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "cow",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "sheep",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "goat",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "pig",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "deer",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "bear",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "elephant",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "giraffe",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "zebra",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "monkey",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "lion",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "tiger",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "wolf",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "fox",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "rabbit",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "squirrel",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "mouse",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "camel",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "panda",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "kangaroo",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "bird",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "duck",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "goose",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "swan",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "chicken",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "eagle",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "owl",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "parrot",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "pigeon",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "seagull",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "penguin",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "fish",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "shark",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "whale",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "dolphin",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "turtle",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "frog",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "snake",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "lizard",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "butterfly",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "bee",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "spider",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "crab",
+      "kind": "thing",
+      "group": "animals"
+    },
+    {
+      "name": "car",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "bus",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "truck",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "van",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "taxi",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "ambulance",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "tractor",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "bulldozer",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "excavator",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "trailer",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "bicycle",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "motorcycle",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "scooter",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "wheelchair",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "stroller",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "cart",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "carriage",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "train",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "tram",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "airplane",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "helicopter",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "boat",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "ship",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "sailboat",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "canoe",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "kayak",
+      "kind": "thing",
+      "group": "vehicles"
+    },
+    {
+      "name": "traffic light",
+      "kind": "thing",
+      "group": "street_objects"
+    },
+    {
+      "name": "stop sign",
+      "kind": "thing",
+      "group": "street_objects"
+    },
+    {
+      "name": "street sign",
+      "kind": "thing",
+      "group": "street_objects"
+    },
+    {
+      "name": "streetlight",
+      "kind": "thing",
+      "group": "street_objects"
+    },
+    {
+      "name": "parking meter",
+      "kind": "thing",
+      "group": "street_objects"
+    },
+    {
+      "name": "fire hydrant",
+      "kind": "thing",
+      "group": "street_objects"
+    },
+    {
+      "name": "mailbox",
+      "kind": "thing",
+      "group": "street_objects"
+    },
+    {
+      "name": "bench",
+      "kind": "thing",
+      "group": "street_objects"
+    },
+    {
+      "name": "trash can",
+      "kind": "thing",
+      "group": "street_objects"
+    },
+    {
+      "name": "bollard",
+      "kind": "thing",
+      "group": "street_objects"
+    },
+    {
+      "name": "traffic cone",
+      "kind": "thing",
+      "group": "street_objects"
+    },
+    {
+      "name": "flag",
+      "kind": "thing",
+      "group": "street_objects"
+    },
+    {
+      "name": "statue",
+      "kind": "thing",
+      "group": "street_objects"
+    },
+    {
+      "name": "fountain",
+      "kind": "thing",
+      "group": "street_objects"
+    },
+    {
+      "name": "utility pole",
+      "kind": "thing",
+      "group": "street_objects"
+    },
+    {
+      "name": "crane",
+      "kind": "thing",
+      "group": "street_objects"
+    },
+    {
+      "name": "barrel",
+      "kind": "thing",
+      "group": "street_objects"
+    },
+    {
+      "name": "chair",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "armchair",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "stool",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "sofa",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "bed",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "mattress",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "pillow",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "cushion",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "table",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "dining table",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "desk",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "cabinet",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "wardrobe",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "dresser",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "bookshelf",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "rack",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "lamp",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "chandelier",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "ceiling fan",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "mirror",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "picture frame",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "painting",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "poster",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "clock",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "vase",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "flowerpot",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "houseplant",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "candle",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "fireplace",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "radiator",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "sink",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "faucet",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "bathtub",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "shower",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "toilet",
+      "kind": "thing",
+      "group": "furniture_and_fixtures"
+    },
+    {
+      "name": "television",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "monitor",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "laptop",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "keyboard",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "computer mouse",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "tablet",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "cell phone",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "telephone",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "camera",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "tripod",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "printer",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "projector",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "speaker",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "headphones",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "microphone",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "remote",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "refrigerator",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "oven",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "stove",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "microwave",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "toaster",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "blender",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "coffee maker",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "kettle",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "washing machine",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "vacuum cleaner",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "hair dryer",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "fan",
+      "kind": "thing",
+      "group": "appliances_and_electronics"
+    },
+    {
+      "name": "bottle",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "wine glass",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "cup",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "mug",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "pitcher",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "can",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "jar",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "bowl",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "plate",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "tray",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "pot",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "pan",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "cutting board",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "knife",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "fork",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "spoon",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "chopsticks",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "box",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "basket",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "bucket",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "bag",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "backpack",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "handbag",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "suitcase",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "book",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "newspaper",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "magazine",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "pen",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "scissors",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "broom",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "brush",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "toothbrush",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "sponge",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "towel",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "hammer",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "wrench",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "screwdriver",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "drill",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "saw",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "shovel",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "ladder",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "rope",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "chain",
+      "kind": "thing",
+      "group": "tableware_containers_and_tools"
+    },
+    {
+      "name": "hat",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "helmet",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "glasses",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "tie",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "scarf",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "shirt",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "jacket",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "coat",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "dress",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "pants",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "glove",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "shoe",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "boot",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "umbrella",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "watch",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "ball",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "sports ball",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "tennis racket",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "baseball bat",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "skateboard",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "surfboard",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "snowboard",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "skis",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "frisbee",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "kite",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "teddy bear",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "doll",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "balloon",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "guitar",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "piano",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "apple",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "banana",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "orange",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "carrot",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "broccoli",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "sandwich",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "pizza",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "hot dog",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "cake",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "donut",
+      "kind": "thing",
+      "group": "sports_clothing_toys_and_food"
+    },
+    {
+      "name": "sky",
+      "kind": "stuff",
+      "group": "sky_and_atmosphere"
+    },
+    {
+      "name": "cloud",
+      "kind": "stuff",
+      "group": "sky_and_atmosphere"
+    },
+    {
+      "name": "fog",
+      "kind": "stuff",
+      "group": "sky_and_atmosphere"
+    },
+    {
+      "name": "mist",
+      "kind": "stuff",
+      "group": "sky_and_atmosphere"
+    },
+    {
+      "name": "shore",
+      "kind": "stuff",
+      "group": "sky_and_atmosphere"
+    },
+    {
+      "name": "embankment",
+      "kind": "stuff",
+      "group": "sky_and_atmosphere"
+    },
+    {
+      "name": "tree",
+      "kind": "stuff",
+      "group": "vegetation"
+    },
+    {
+      "name": "palm tree",
+      "kind": "stuff",
+      "group": "vegetation"
+    },
+    {
+      "name": "branch",
+      "kind": "stuff",
+      "group": "vegetation"
+    },
+    {
+      "name": "leaf",
+      "kind": "stuff",
+      "group": "vegetation"
+    },
+    {
+      "name": "foliage",
+      "kind": "stuff",
+      "group": "vegetation"
+    },
+    {
+      "name": "bush",
+      "kind": "stuff",
+      "group": "vegetation"
+    },
+    {
+      "name": "shrub",
+      "kind": "stuff",
+      "group": "vegetation"
+    },
+    {
+      "name": "hedge",
+      "kind": "stuff",
+      "group": "vegetation"
+    },
+    {
+      "name": "grass",
+      "kind": "stuff",
+      "group": "vegetation"
+    },
+    {
+      "name": "lawn",
+      "kind": "stuff",
+      "group": "vegetation"
+    },
+    {
+      "name": "meadow",
+      "kind": "stuff",
+      "group": "vegetation"
+    },
+    {
+      "name": "moss",
+      "kind": "stuff",
+      "group": "vegetation"
+    },
+    {
+      "name": "ivy",
+      "kind": "stuff",
+      "group": "vegetation"
+    },
+    {
+      "name": "vine",
+      "kind": "stuff",
+      "group": "vegetation"
+    },
+    {
+      "name": "fern",
+      "kind": "stuff",
+      "group": "vegetation"
+    },
+    {
+      "name": "flower",
+      "kind": "stuff",
+      "group": "vegetation"
+    },
+    {
+      "name": "crop",
+      "kind": "stuff",
+      "group": "vegetation"
+    },
+    {
+      "name": "forest",
+      "kind": "stuff",
+      "group": "vegetation"
+    },
+    {
+      "name": "bamboo",
+      "kind": "stuff",
+      "group": "vegetation"
+    },
+    {
+      "name": "straw",
+      "kind": "stuff",
+      "group": "vegetation"
+    },
+    {
+      "name": "hay",
+      "kind": "stuff",
+      "group": "vegetation"
+    },
+    {
+      "name": "ground",
+      "kind": "stuff",
+      "group": "terrain_and_earth"
+    },
+    {
+      "name": "dirt",
+      "kind": "stuff",
+      "group": "terrain_and_earth"
+    },
+    {
+      "name": "soil",
+      "kind": "stuff",
+      "group": "terrain_and_earth"
+    },
+    {
+      "name": "mud",
+      "kind": "stuff",
+      "group": "terrain_and_earth"
+    },
+    {
+      "name": "sand",
+      "kind": "stuff",
+      "group": "terrain_and_earth"
+    },
+    {
+      "name": "beach",
+      "kind": "stuff",
+      "group": "terrain_and_earth"
+    },
+    {
+      "name": "dune",
+      "kind": "stuff",
+      "group": "terrain_and_earth"
+    },
+    {
+      "name": "gravel",
+      "kind": "stuff",
+      "group": "terrain_and_earth"
+    },
+    {
+      "name": "pebble",
+      "kind": "stuff",
+      "group": "terrain_and_earth"
+    },
+    {
+      "name": "rock",
+      "kind": "stuff",
+      "group": "terrain_and_earth"
+    },
+    {
+      "name": "stone",
+      "kind": "stuff",
+      "group": "terrain_and_earth"
+    },
+    {
+      "name": "boulder",
+      "kind": "stuff",
+      "group": "terrain_and_earth"
+    },
+    {
+      "name": "cliff",
+      "kind": "stuff",
+      "group": "terrain_and_earth"
+    },
+    {
+      "name": "mountain",
+      "kind": "stuff",
+      "group": "terrain_and_earth"
+    },
+    {
+      "name": "hill",
+      "kind": "stuff",
+      "group": "terrain_and_earth"
+    },
+    {
+      "name": "valley",
+      "kind": "stuff",
+      "group": "terrain_and_earth"
+    },
+    {
+      "name": "canyon",
+      "kind": "stuff",
+      "group": "terrain_and_earth"
+    },
+    {
+      "name": "desert",
+      "kind": "stuff",
+      "group": "terrain_and_earth"
+    },
+    {
+      "name": "snow",
+      "kind": "stuff",
+      "group": "terrain_and_earth"
+    },
+    {
+      "name": "ice",
+      "kind": "stuff",
+      "group": "terrain_and_earth"
+    },
+    {
+      "name": "glacier",
+      "kind": "stuff",
+      "group": "terrain_and_earth"
+    },
+    {
+      "name": "water",
+      "kind": "stuff",
+      "group": "water"
+    },
+    {
+      "name": "ocean",
+      "kind": "stuff",
+      "group": "water"
+    },
+    {
+      "name": "sea",
+      "kind": "stuff",
+      "group": "water"
+    },
+    {
+      "name": "wave",
+      "kind": "stuff",
+      "group": "water"
+    },
+    {
+      "name": "river",
+      "kind": "stuff",
+      "group": "water"
+    },
+    {
+      "name": "stream",
+      "kind": "stuff",
+      "group": "water"
+    },
+    {
+      "name": "lake",
+      "kind": "stuff",
+      "group": "water"
+    },
+    {
+      "name": "pond",
+      "kind": "stuff",
+      "group": "water"
+    },
+    {
+      "name": "puddle",
+      "kind": "stuff",
+      "group": "water"
+    },
+    {
+      "name": "canal",
+      "kind": "stuff",
+      "group": "water"
+    },
+    {
+      "name": "harbor",
+      "kind": "stuff",
+      "group": "water"
+    },
+    {
+      "name": "swimming pool",
+      "kind": "stuff",
+      "group": "water"
+    },
+    {
+      "name": "waterfall",
+      "kind": "stuff",
+      "group": "water"
+    },
+    {
+      "name": "road",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "street",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "highway",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "asphalt",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "pavement",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "sidewalk",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "crosswalk",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "curb",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "alley",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "driveway",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "parking lot",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "plaza",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "courtyard",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "path",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "trail",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "boardwalk",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "bridge",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "overpass",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "tunnel",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "railroad",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "platform",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "runway",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "dock",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "pier",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "playing field",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "tennis court",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "stadium",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "playground",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "patio",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "yard",
+      "kind": "stuff",
+      "group": "roads_and_outdoor_grounds"
+    },
+    {
+      "name": "building",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "house",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "skyscraper",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "tower",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "barn",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "shed",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "cabin",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "castle",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "church",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "temple",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "tent",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "canopy",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "awning",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "roof",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "chimney",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "facade",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "balcony",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "porch",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "arch",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "pillar",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "column",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "fence",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "railing",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "guardrail",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "gate",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "scaffolding",
+      "kind": "stuff",
+      "group": "buildings_and_structures"
+    },
+    {
+      "name": "wall",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    },
+    {
+      "name": "ceiling",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    },
+    {
+      "name": "floor",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    },
+    {
+      "name": "wood",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    },
+    {
+      "name": "carpet",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    },
+    {
+      "name": "rug",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    },
+    {
+      "name": "mat",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    },
+    {
+      "name": "tile",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    },
+    {
+      "name": "marble",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    },
+    {
+      "name": "concrete",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    },
+    {
+      "name": "brick",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    },
+    {
+      "name": "metal",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    },
+    {
+      "name": "glass",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    },
+    {
+      "name": "plastic",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    },
+    {
+      "name": "cardboard",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    },
+    {
+      "name": "paper",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    },
+    {
+      "name": "fabric",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    },
+    {
+      "name": "cloth",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    },
+    {
+      "name": "curtain",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    },
+    {
+      "name": "window",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    },
+    {
+      "name": "door",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    },
+    {
+      "name": "stairs",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    },
+    {
+      "name": "counter",
+      "kind": "stuff",
+      "group": "indoor_surfaces_and_materials"
+    }
+  ]
+}

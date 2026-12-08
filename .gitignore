@@ -1,0 +1,46 @@
+# OS & Editor artifacts
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Python / Build caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# Weights, datasets, logs, and outputs
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.pkl
+*.pt
+!downstream/sscl_fvit/datasets/embeddings/*.pt
+/logs/
+/runs/
+/outputs/
+/work_dirs/
+/checkpoints/
+/datasets/
+*.log
+*.tmp
+.env
+.env.*
